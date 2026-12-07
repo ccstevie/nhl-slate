@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T17:56:02.584079+00:00",
+  "generated_at": "2026-12-07T20:23:22.373760+00:00",
   "model": "multi-provider",
   "games": [
     {
@@ -13,17 +13,17 @@
       "provider": "gemini",
       "preview": {
         "headline": "Avalanche Bring Hot Streak to Long Island to Face Sorokin and the Islanders",
-        "summary": "The surging Colorado Avalanche roll into town riding a seven-game winning streak, taking on an Islanders squad that holds a rest advantage despite a busy recent schedule.",
-        "away_analysis": "The Avalanche are firing on all cylinders, anchored by a blistering 51.97 Corsi For % and a top-tier offense generating high volume at third overall in Corsi For per 60. Colorado supports this possession dominance with strong high-danger chance control, ranking fifth in high-danger chances percentage while converting at an elite level to back up their fourth-ranked goals for percentage.",
-        "home_analysis": "The Islanders have relied heavily on efficiency and special teams to offset underlying possession struggles, ranking 27th in expected goals percentage and 30th in high-danger chances share. However, Ilya Sorokin provides a massive backbone between the pipes, sitting second in goals saved above expected over his last 20 games to mask a defense allowing a league-worst 2.99 expected goals against per 60.",
+        "summary": "The surging Colorado Avalanche hit the road on a seven-game winning streak to face a New York Islanders squad that relies heavily on elite goaltending to offset defensive struggles.",
+        "away_analysis": "The Avalanche roll in playing exceptional hockey, ranked 4th in actual goals percentage (60.87%) and 7th in expected goals percentage. Led by a high-octane attack that generates plenty of volume (3rd in Corsi For/60) and high-danger looks (5th in HDCF%), Colorado complements its offensive pressure with strong special teams, ranking inside the top 10 on both the power play and penalty kill.",
+        "home_analysis": "The Islanders find themselves fighting uphill in underlying metrics, ranking 27th in expected goals percentage and 30th in high-danger chance share while bleeding high-danger opportunities defensively. Fortunately, Ilya Sorokin provides a massive anchor, ranking 2nd in GSAx over his last 20 games to mask a defense that allows 2.99 expected goals against per 60. New York will need that elite goaltending to hold up against a relentless Colorado attack, especially with a power play that struggles down at 29th in the league.",
         "matchup_edges": [
-          "Colorado dominates territorial play and chance generation, holding top-10 ranks in both Corsi and expected goals share.",
-          "New York possesses a clear edge in high-end goaltending form with Sorokin ranking second in GSAx over his last 20 games.",
-          "Special teams favor the visitors, as the Avalanche boast a top-10 power play facing a struggling Islanders penalty kill unit."
+          "Colorado dominates territorial play and high-danger chance generation, holding a massive structural advantage over New York's 30th-ranked high-danger share.",
+          "The Avalanche possess a distinct special-teams edge, clicking at 24.21% on the power play compared to the Islanders' 16.88% unit.",
+          "New York counters with elite goaltending via Sorokin's 2nd-ranked recent GSAx, giving them a high-end stabilizer in net."
         ],
-        "x_factor": "Ilya Sorokin's ability to withstand sustained offensive pressure from Colorado's elite volume-shooting attack.",
-        "key_question": "Can Sorokin's stellar goaltending continue to defy the Islanders' poor underlying defensive metrics against a relentless Avalanche attack?",
-        "quick_takeaway": "Colorado's overwhelming shot generation and possession metrics clash directly with Sorokin's elite ability to steal games for New York."
+        "x_factor": "Ilya Sorokin's ability to withstand sustained pressure against Colorado's 3rd-ranked shot-generating offense.",
+        "key_question": "Can the Islanders' high-end goaltending completely neutralize the Avalanche's overwhelming possession advantage?",
+        "quick_takeaway": "Colorado's dominant chance generation and special teams clash with Sorokin's elite netminding in what shapes up as a classic test of structure versus goaltending."
       }
     },
     {
@@ -36,18 +36,18 @@
       },
       "provider": "gemini",
       "preview": {
-        "headline": "Devils Bring Seven-Game Win Streak into Hudson River Rivalry Clash",
-        "summary": "The New Jersey Devils carry a scorching seven-game winning streak into Madison Square Garden to face a New York Rangers squad looking to rebound from a recent loss. Both teams played three games over the last seven days and enter with one day of rest.",
-        "away_analysis": "The Devils are rolling, supported by top-tier finishing efficiency that ranks 6th in shooting percentage at 11.54% and drives a 6th-ranked goals-for percentage of 56.52%. Their underlying metrics sit firmly in the middle tier, with expected goals percentage ranking 9th, but disciplined play keeps them clean as they boast the league's fewest penalties taken per 60.",
-        "home_analysis": "The Rangers have struggled to generate consistent play-control, ranking 22nd in Corsi-for percentage and 25th in shooting percentage at 8.27%. However, they feature a stellar penalty kill that ranks 3rd in the league at 85.23%, though they take penalties at a much higher frequency than their cross-river rivals.",
+        "headline": "Devils Bring Seven-Game Winning Streak Into Metropolitan Clash With Rangers",
+        "summary": "The New Jersey Devils put their blistering seven-game winning streak on the line against a New York Rangers squad looking to bounce back. Both teams enter on identical rest after playing three games in the last seven days.",
+        "away_analysis": "The Devils arrive playing elite hockey, backed by a strong 51.76 expected goals percentage ranking 9th and an opportunistic shooting percentage of 11.54 that helps drive their 6th-ranked goals-for percentage. They limit infractions exceptionally well, boasting the league's fewest penalties taken per 60 minutes, though their 29th-ranked penalty kill remains a glaring vulnerability. Hellebuyck provides steady stability in net with a 16th-ranked GSAx over his last 20 games.",
+        "home_analysis": "The Rangers lean heavily on a stellar 3rd-ranked penalty kill at 85.23 percent to anchor their defensive structure, even as they struggle to generate consistent shot attempts at 22nd in Corsi For percentage. Offensively, New York has suffered from an anemic 8.27 shooting percentage ranking 25th, translating into middling expected-goal metrics. Korpisalo holds down the crease with a 21st-ranked GSAx over his last 20 appearances, facing an uphill battle against New Jersey's red-hot attack.",
         "matchup_edges": [
-          "Devils hold a massive advantage in finishing efficiency, ranking 6th in shooting percentage compared to the Rangers at 25th.",
-          "Rangers possess an elite penalty kill ranking 3rd in the league, which will be tested against New Jersey's power play.",
-          "Devils excel at discipline, taking the fewest penalties in the NHL per 60 minutes."
+          "New Jersey holds a significant advantage in finishing ability, ranking 6th in shooting percentage compared to New York's 25th.",
+          "The Rangers possess a major special teams edge on the penalty kill, ranking 3rd in the league while the Devils sit 29th.",
+          "The Devils control play more effectively at 5-on-5, sitting 9th in expected goals percentage while the Rangers rank 16th."
         ],
-        "x_factor": "Special teams battle, specifically how New York's elite penalty kill handles a Devils team that stays out of the box better than anyone else.",
-        "key_question": "Can the Rangers jumpstart a cold offense against Hellebuyck and end New Jersey's seven-game surge?",
-        "quick_takeaway": "New Jersey arrives riding a seven-game winning streak and elite finishing talent, while the Rangers lean on a top-tier penalty kill to try and stifle their momentum."
+        "x_factor": "New Jersey's high-octane finishing facing off against New York's elite penalty kill.",
+        "key_question": "Can the Rangers stay out of the penalty box and exploit the Devils' vulnerable 29th-ranked penalty kill?",
+        "quick_takeaway": "The red-hot Devils bring superior 5-on-5 metrics and elite finishing into enemy territory, but the Rangers' shutdown penalty kill provides a counterpunch."
       }
     },
     {
@@ -60,18 +60,18 @@
       },
       "provider": "gemini",
       "preview": {
-        "headline": "Lightning Host Blue Jackets in Atlantic Division Battle",
-        "summary": "The Tampa Bay Lightning return home to face the Columbus Blue Jackets on December 7, 2026, looking to rebound from a recent loss while leveraging elite underlying shot and chance metrics against a surging Columbus squad.",
-        "away_analysis": "The Blue Jackets arrive on a three-game winning streak despite playing heavy recent minutes with three games in seven days. Columbus drives strong shot-attempt generation, ranking 5th in Corsi For %, but struggles mightily to convert those looks into actual goals due to a 29th-ranked 7.45 shooting percentage and a low high-danger chance share.",
-        "home_analysis": "The Lightning possess a massive territorial and quality advantage, ranking 2nd in Expected Goals % and 3rd in High Danger Chances %. Tampa Bay suppresses chances at an elite level, leading the league in expected goals against per 60 while holding a significant edge in goaltending with Vasilevskiy.",
+        "headline": "Lightning Host Blue Jackets in Atlantic Division Clash",
+        "summary": "The Columbus Blue Jackets travel to face the Tampa Bay Lightning on December 7, 2026, looking to avenge a November 12 defeat while riding a three-game winning streak. Both teams enter on one day of rest, though the Blue Jackets face a heavier recent schedule with three games in the last seven days.",
+        "away_analysis": "The Blue Jackets control play well at 5-on-5, ranking 5th in Corsi For % and 4th in Corsi For/60, but they struggle to finish with a 29th-ranked shooting percentage of 7.45%. This lack of conversion drags down their high-danger chance share to 28th overall, placing heavy pressure on Greaves to anchor a defense facing a high-powered opponent.",
+        "home_analysis": "The Lightning boast elite underlying metrics, sitting 2nd in expected goals percentage and boasting the league's top-ranked expected goals against per 60. Backed by Vasilevskiy, Tampa Bay dominates possession and suppression while also winning the special teams battle on paper against Columbus.",
         "matchup_edges": [
-          "Tampa Bay holds a commanding advantage in expected goals and high-danger chance generation.",
-          "Columbus generates plenty of raw shot volume but ranks near the bottom of the league in shooting percentage.",
-          "The Lightning boast superior defensive suppression, anchoring the league's top-ranked expected goals against rate."
+          "Tampa Bay holds a massive advantage in expected goals against per 60, ranking 1st compared to Columbus at 23rd.",
+          "The Lightning control high-danger chances much better, ranking 3rd in high-danger chances % while the Blue Jackets sit 28th.",
+          "Columbus generates plenty of shot volume with the 4th-best Corsi For/60, but Tampa Bay counters with the 2nd-best Corsi Against/60 in the league."
         ],
-        "x_factor": "Can Columbus translate high volume Corsi generation into actual high-danger pressure against Tampa Bay's stingy defensive structure?",
-        "key_question": "Will Greaves and the Blue Jackets special teams hold firm against the Lightning's dominant possession metrics?",
-        "quick_takeaway": "Tampa Bay's elite chance suppression and high-danger control heavily contrast with Columbus's volume-heavy yet low-converting attack."
+        "x_factor": "Columbus shooting percentage struggles versus Tampa Bay's elite defensive suppression.",
+        "key_question": "Can the Blue Jackets translate their strong shot-attempt volume into actual high-danger goals against Vasilevskiy and the stingy Lightning defense?",
+        "quick_takeaway": "Tampa Bay's elite chance suppression and high-danger control give them a distinct upper hand against a volume-shooting Columbus squad struggling to finish."
       }
     },
     {
@@ -84,18 +84,18 @@
       },
       "provider": "gemini",
       "preview": {
-        "headline": "Capitals Look to Sweep Season Series Against Struggling Canucks",
-        "summary": "The Washington Capitals visit the Vancouver Canucks on December 7, 2026, looking to build on a recent 3-0 shutout win against the same opponent just six days prior. Both teams enter on identical rest with one full calendar day off and three games played over the last seven days, but they trend in opposite directions.",
-        "away_analysis": "The Capitals bring a potent possession profile into this matchup, ranking 4th in expected goals percentage at 55.26 and 2nd in expected goals for per 60. Washington also features a dangerous power play operating at 25.68 percent, which ranks 7th in the league. With Thompson in net and a strong underlying shot-attempt share ranking 6th in Corsi For percentage, the Capitals consistently control the run of play.",
-        "home_analysis": "The Canucks are mired in a severe seven-game losing streak and rank dead last in the NHL in expected goals percentage at 41.12 and goals for percentage at 35.42. Vancouver struggles mightily to generate offense, sitting 32nd in expected goals for per 60, while their penalty kill ranks 32nd in the league at a dismal 59.0 percent. Merilinen and the Canucks face an uphill battle to turn around their offensive drought and defensive leakage on home ice.",
+        "headline": "Capitals Visit Struggling Canucks Seeking Season Sweep",
+        "summary": "The Washington Capitals travel to Vancouver to face a reeling Canucks squad mired in a seven-game losing streak. Both teams played three games in the last seven days and enter with one day of rest, but their underlying metrics point in vastly opposite directions.",
+        "away_analysis": "The Capitals control play effectively, ranking sixth in Corsi For percentage (53.7%) and fourth in expected goals percentage (55.26%). They generate consistent pressure with the league's second-best expected goals for per 60 minutes (3.09) and back it up with a dangerous power play operating at 25.68 percent.",
+        "home_analysis": "Vancouver is mired in a deep slump, ranking 32nd in expected goals percentage (41.12%) and carrying a dismal 35.42 goals for percentage. The Canucks struggle mightily to generate offense, ranking dead last in expected goals for per 60, while their penalty kill sits at the bottom of the league at 59 percent.",
         "matchup_edges": [
-          "Washington holds a massive underlying advantage in expected goals generation, ranking 2nd in expected goals for per 60 compared to Vancouver's last-place ranking.",
-          "The Capitals feature a top-10 power play facing off against a Canucks penalty kill that ranks last in the league at 59.0 percent.",
-          "Washington controls possession effectively with the 6th-best Corsi For percentage, whereas Vancouver sits 27th in shot-attempt share."
+          "Washington holds a massive territorial advantage with top-tier possession metrics compared to Vancouver's 32nd-ranked expected goals share.",
+          "The Capitals feature a potent power play ranking seventh in the NHL facing off against the league's worst penalty kill.",
+          "Washington's second-ranked expected goals generation per 60 contrasts sharply with Vancouver's last-ranked offensive output."
         ],
-        "x_factor": "Vancouver's special teams execution, particularly a penalty kill that must find a way to slow down Washington's potent 7th-ranked power play.",
-        "key_question": "Can the Canucks snap their seven-game skid and solve their offensive woes, or will the Capitals coast on their superior possession metrics?",
-        "quick_takeaway": "Washington boasts overwhelming advantages in possession and special teams against a Vancouver squad mired in a seven-game slide and ranking last in expected goals."
+        "x_factor": "Special teams efficiency, particularly Washington's top-10 power play exploiting Vancouver's league-worst penalty kill.",
+        "key_question": "Can the Canucks find any offensive traction to snap their seven-game skid, or will the Capitals dictate the pace from the opening drop?",
+        "quick_takeaway": "Washington brings elite possession and chance-generation metrics into a matchup against a Vancouver team struggling significantly across all underlying categories."
       }
     }
   ]
