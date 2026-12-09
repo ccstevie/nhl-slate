@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T15:50:46.298543+00:00",
+  "generated_at": "2026-12-09T21:55:25.652199+00:00",
   "model": "multi-provider",
   "games": [
     {
@@ -12,18 +12,18 @@
       },
       "provider": "gemini",
       "preview": {
-        "headline": "Red Wings Look to Halt Skid Against Red-Hot Devils",
-        "summary": "The Detroit Red Wings travel to face the New Jersey Devils on December 9, 2026, looking to snap a four-game losing streak. Meanwhile, the Devils enter this matchup riding an impressive eight-game winning streak despite playing on a tighter schedule.",
-        "away_analysis": "The Red Wings are caught in a brutal finishing slump, ranking 29th in Goals For % at 42.22% while dragging a miserable 7.66% shooting percentage (28th). That underperformance overshadows strong play-driving metrics, including a 13th-ranked Corsi For % and a top-10 high-danger chance share. With three days of rest and Tarasov anchoring the crease with strong recent play, Detroit has the underlying tools to bounce back if they can finally convert their chances.",
-        "home_analysis": "The Devils are scorching hot with eight straight wins, fueled by an elite 13.49% shooting clip that ranks 4th in the league. New Jersey plays a disciplined style, taking the fewest penalties per 60 minutes in the NHL, which helps mask a shaky penalty kill that ranks 29th. Backed by Hellebuyck in goal, they turn their scoring efficiency into tangible results despite middling possession numbers.",
+        "headline": "Red Wings Look to Snap Skid Against Red-Hot Devils",
+        "summary": "The Detroit Red Wings travel to face the New Jersey Devils on December 9, 2026, looking to break a four-game losing streak. The Devils enter this matchup riding an impressive eight-game winning streak, contrasting sharply with their visitors' current struggles.",
+        "away_analysis": "The Red Wings are caught in a brutal finishing slump, ranking 29th in Goals For % despite generating strong underlying shot metrics like a 13th-ranked Corsi For % and a 9th-ranked High Danger Chances %. Their 7.66 shooting percentage sits 28th in the league, showing that their offensive chance creation simply isn't converting into actual goals. With three days of rest, Detroit has had plenty of time to reset, and they will lean on Tarasov, who ranks 5th in GSAx over his last 20 games.",
+        "home_analysis": "The Devils are finding ways to win consistently, backed by a scorching 13.49 shooting percentage that ranks 4th in the league and powers their 5th-ranked Goals For %. They play disciplined hockey, taking the fewest penalties in the league per 60 minutes, which helps mask a shaky penalty kill that ranks 29th. Connor Hellebuyck anchors the crease, holding a respectable 16th-ranked GSAx over his last 20 games.",
         "matchup_edges": [
-          "Detroit holds a clear edge in generating high-danger chances, ranking 9th compared to New Jersey at 11th.",
-          "New Jersey boasts superior finishing ability, ranking 4th in shooting percentage while Detroit languishes at 28th.",
-          "The Devils feature superior discipline, taking the fewest penalties in the league, while the Red Wings struggle heavily on the penalty kill."
+          "Detroit holds a clear advantage in high-danger chance generation, ranking 9th compared to New Jersey at 11th.",
+          "New Jersey boasts elite finishing efficiency with the league's 4th-best shooting percentage, far outstripping Detroit's 28th-ranked mark.",
+          "The Devils are exceptionally disciplined, ranking 1st in fewest penalties taken per 60 minutes."
         ],
-        "x_factor": "Shooting percentage regression versus continuation—Detroit is due for positive finishing luck, while New Jersey's high conversion rate has fueled their eight-game tear.",
-        "key_question": "Can the well-rested Red Wings finally solve their finishing woes against a Devils team that is winning games on high-end efficiency despite a condensed schedule?",
-        "quick_takeaway": "Detroit brings the underlying possession and chance-generation advantage, but New Jersey's blistering shooting percentage and eight-game winning streak make them a tough out at home."
+        "x_factor": "Special teams execution, specifically whether Detroit can exploit New Jersey's 29th-ranked penalty kill while keeping their own struggling 27th-ranked unit clean.",
+        "key_question": "Will the Red Wings' underlying possession metrics finally translate to goals, or will the Devils' high-octane shooting efficiency extend their winning streak to nine games?",
+        "quick_takeaway": "Detroit generates plenty of chances but can't buy a goal, while New Jersey is riding an eight-game winning streak fueled by elite shooting efficiency and discipline."
       }
     },
     {
@@ -31,23 +31,23 @@
       "away_team": "Maple Leafs",
       "home_team": "Stars",
       "goalies": {
-        "away": "Stolarz",
+        "away": "Bobrovsky",
         "home": "Oettinger"
       },
       "provider": "gemini",
       "preview": {
-        "headline": "Maple Leafs Visit Stars in Battle of Well-Rested Contenders",
-        "summary": "Both teams enter this matchup fully rested with three days off, setting the stage for a tight structural battle. Dallas brings an elite defensive suppression game against a Toronto squad searching for finishing consistency.",
-        "away_analysis": "The Maple Leafs enter on a two-game skid, weighed down by a bottom-tier 8.33 shooting percentage that drags their actual goals percentage down to 27th despite mid-pack underlying expected-goal numbers. However, Toronto boasts a dangerous power play operating at 28.05% (4th) and a strong 81.72% penalty kill, giving them dangerous special teams weapons to exploit small margins. Anthony Stolarz handles the crease looking to rebound behind a team that controls under 50% of the overall shot and high-danger shares.",
-        "home_analysis": "The Stars feature one of the stingiest defensive environments in the league, pacing the NHL by allowing a league-best 47.61 Corsi Against per 60. Dallas pairs this suppression with a top-tier penalty kill operating at 87.37% (2nd) and superior high-danger chance control (10th). Jake Oettinger anchors the back end backed by a strong recent GSAx ranking of 8th over his last 20 appearances.",
+        "headline": "Stars Host Maple Leafs in a Battle of Elite Special Teams and Defensive Structure",
+        "summary": "The Toronto Maple Leafs travel to face the Dallas Stars on December 9, 2026, with both teams entering well-rested after three days off. While Dallas boasts a top-tier defensive suppression system and stellar penalty kill, Toronto brings an elite power play that could neutralize structural disadvantages.",
+        "away_analysis": "The Maple Leafs are searching for traction amid a two-game losing skid, anchored by a bottom-third goals-for percentage of 43.75% that significantly trails their 49.11% expected goals rate. Their offense is heavily reliant on an elite power play clicking at 28.05%, ranking 4th in the league, which helps mask a subpar 26th-ranked shooting percentage of 8.33%.",
+        "home_analysis": "The Stars enter fresh off a win, powered by a suffocating defense that allows a league-best 47.61 Corsi Against per 60 minutes. Combined with the league's 2nd-ranked penalty kill at 87.37% and Oettinger holding a strong 8th-rank in recent GSAx, Dallas makes life exceptionally difficult for opposing offenses at 5-on-5.",
         "matchup_edges": [
-          "Dallas defensive suppression, ranking 1st in Corsi Against per 60 against Toronto's 22nd-ranked shot generation.",
-          "Special teams firepower for Toronto, holding the 4th-ranked power play against a disciplined Dallas penalty kill.",
-          "High-danger share advantage for the Stars, sitting 10th in HDCF% compared to the Maple Leafs at 17th."
+          "Dallas owns a massive defensive suppression advantage, ranking 1st in Corsi Against per 60 compared to Toronto at 16th.",
+          "Toronto holds a clear power-play edge, ranking 4th in the league compared to Dallas at 12th.",
+          "The Stars boast a significant special teams cushion on the penalty kill, ranking 2nd while suppressing high-danger chances at a top-10 clip."
         ],
-        "x_factor": "Jake Oettinger's netfront presence against Toronto's high-converting power play unit.",
-        "key_question": "Can the Maple Leafs break through Dallas's suffocating defensive structure and solve their ongoing shooting slump?",
-        "quick_takeaway": "Dallas enters with a distinct defensive and structural advantage, but Toronto's lethal power play makes them a constant threat to capitalize on any lapses."
+        "x_factor": "Special teams efficiency, specifically whether Toronto's lethal power play can breach the stingy 2nd-ranked penalty kill of the Stars.",
+        "key_question": "Can the Maple Leafs generate enough sustained 5-on-5 offense against a Stars team that suppresses shot attempts better than anyone else in the league?",
+        "quick_takeaway": "Dallas enters with superior defensive structure and goaltending form, but Toronto's dangerous power play creates a fascinating special-teams clash."
       }
     },
     {
@@ -58,18 +58,20 @@
         "away": "Nedeljkovic",
         "home": "Kuemper"
       },
-      "provider": "groq",
+      "provider": "gemini",
       "preview": {
-        "headline": "Sharks vs. Kings: A Battle of Possession and Discipline",
-        "summary": "The Sharks, riding a short win streak and battling a heavy schedule, will test their superior Corsi and high‑danger generation against the Kings’ disciplined defense and higher shooting efficiency. With both teams carrying similar power‑play rates, the game will hinge on how each side manages penalties and converts their shot‑attempt advantage into goals.",
-        "away_analysis": "SJS owns a 51.04% Corsi and a 49.06% high‑danger share—both among the top 20—yet their 8.9% shooting lags behind the league. Their recent 2‑game stretch in four days and zero rest days could sap the finishers, making any over‑performance in finishing a surprise.",
-        "home_analysis": "LAK’s 47.88% Corsi and 47.29% high‑danger share are lower, but their 10.26% shooting and 50% GF% give them a more efficient conversion. With three days of rest and only one game in the past four days, the Kings have a recovery edge that could sharpen their penalty‑kill and defensive structure.",
+        "headline": "Sharks Visit Kings for Pacific Division Clash",
+        "summary": "The San Jose Sharks hit the road to face the Los Angeles Kings in a Pacific Division matchup, entering with heavy schedule fatigue against a well-rested opponent.",
+        "away_analysis": "The Sharks possess a middle-of-the-pack Corsi For % at 51.04 ranking 15th, but their actual goal-scoring trails behind with a 44.78 Goals For % ranking 22nd. Their underlying expected goal share of 50.12% suggests they control a fair amount of play, but a low 8.9% shooting percentage and vulnerable 70.34% penalty kill rank 30th keep them grounded. Playing on zero days rest after logging four games in the last seven days adds an immense physical hurdle.",
+        "home_analysis": "The Kings counter with a distinct rest advantage, enjoying three full calendar days off while holding a strong 2.39 expected goals against per 60 that ranks 5th in the league. Los Angeles holds a 50.0 Goals For % despite lagging behind in possession metrics with a 47.88 Corsi For % ranking 24th, relying heavily on a solid 10.26% shooting percentage. Their 71.76% penalty kill remains a concern, but facing a tired opponent should help mask those deficiencies.",
         "matchup_edges": [
-          "Sharks’ higher Corsi and high‑danger share give them possession control; Kings’ better shooting and rest could translate to higher goal output; both teams’ power‑play rates are similar, so penalty kills will be decisive"
+          "Los Angeles holds a massive rest advantage with 3 full days off compared to San Jose playing on zero days rest.",
+          "San Jose controls play better analytically with a 51.04 Corsi For % compared to Los Angeles at 47.88%.",
+          "The Kings boast a stingy defense that suppresses expected goals at 2.39 per 60, ranking 5th in the league."
         ],
-        "x_factor": "The Sharks’ ability to generate high‑danger chances will be tested against the Kings’ strong penalty‑kill and defensive discipline. A single over‑or‑under on the Kings’ 71.76% kill could swing the game.",
-        "key_question": "Will the Sharks’ possession advantage overcome their lower shooting efficiency, or will the Kings’ disciplined defense and better finishers win the day?",
-        "quick_takeaway": "Sharks’ possession edge meets Kings’ shooting efficiency—penalty kills and finishing will decide the winner."
+        "x_factor": "Fatigue vs. Freshness: The Sharks are playing their fourth game in seven days with zero rest, while the Kings have had three days to prepare.",
+        "key_question": "Can the Sharks overcome severe schedule fatigue and exploit the Kings' lower possession metrics?",
+        "quick_takeaway": "San Jose holds better underlying possession metrics, but Los Angeles enters completely rested and defensively stingy at even strength."
       }
     }
   ]
