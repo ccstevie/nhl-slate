@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-11",
+  "generated_at": "2026-12-12",
   "games": [
     {
-      "game_date": "2026-12-11",
+      "game_date": "2026-12-12",
       "away_team": {
         "team": "Islanders",
         "team_abbrev": "NYI",
         "current_streak": "L3",
-        "games_last_4_days": 2,
-        "games_last_7_days": 3,
-        "rest_days": 0,
+        "games_last_4_days": 1,
+        "games_last_7_days": 2,
+        "rest_days": 1,
         "previous_head_to_head": {
           "date": "2026-11-05",
           "game_id": 2026020255,
@@ -27,7 +27,7 @@
         "current_streak": "W2",
         "games_last_4_days": 1,
         "games_last_7_days": 2,
-        "rest_days": 2,
+        "rest_days": 3,
         "previous_head_to_head": {
           "date": "2026-11-05",
           "game_id": 2026020255,
@@ -45,14 +45,14 @@
       }
     },
     {
-      "game_date": "2026-12-11",
+      "game_date": "2026-12-12",
       "away_team": {
         "team": "Rangers",
         "team_abbrev": "NYR",
         "current_streak": "L3",
-        "games_last_4_days": 2,
+        "games_last_4_days": 1,
         "games_last_7_days": 3,
-        "rest_days": 2,
+        "rest_days": 3,
         "previous_head_to_head": {
           "date": "2026-10-02",
           "game_id": 2026020017,
@@ -70,7 +70,7 @@
         "current_streak": "L5",
         "games_last_4_days": 1,
         "games_last_7_days": 2,
-        "rest_days": 1,
+        "rest_days": 2,
         "previous_head_to_head": {
           "date": "2026-10-02",
           "game_id": 2026020017,
@@ -88,14 +88,14 @@
       }
     },
     {
-      "game_date": "2026-12-11",
+      "game_date": "2026-12-12",
       "away_team": {
         "team": "Flames",
         "team_abbrev": "CGY",
         "current_streak": "W2",
         "games_last_4_days": 2,
         "games_last_7_days": 3,
-        "rest_days": 0,
+        "rest_days": 1,
         "previous_head_to_head": {
           "date": "2026-11-08",
           "game_id": 2026020281,
@@ -113,7 +113,7 @@
         "current_streak": "L5",
         "games_last_4_days": 1,
         "games_last_7_days": 2,
-        "rest_days": 2,
+        "rest_days": 3,
         "previous_head_to_head": {
           "date": "2026-11-08",
           "game_id": 2026020281,
@@ -131,14 +131,14 @@
       }
     },
     {
-      "game_date": "2026-12-11",
+      "game_date": "2026-12-12",
       "away_team": {
         "team": "Kings",
         "team_abbrev": "LAK",
         "current_streak": "W2",
         "games_last_4_days": 1,
         "games_last_7_days": 2,
-        "rest_days": 1,
+        "rest_days": 2,
         "previous_head_to_head": {
           "date": "2026-12-09",
           "game_id": 2026020498,
@@ -155,8 +155,8 @@
         "team_abbrev": "SJS",
         "current_streak": "L1",
         "games_last_4_days": 2,
-        "games_last_7_days": 4,
-        "rest_days": 1,
+        "games_last_7_days": 3,
+        "rest_days": 2,
         "previous_head_to_head": {
           "date": "2026-12-09",
           "game_id": 2026020498,
