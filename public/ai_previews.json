@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T17:31:25.257263+00:00",
+  "generated_at": "2026-12-13T22:26:37.218251+00:00",
   "model": "multi-provider",
   "games": [
     {
@@ -12,18 +12,18 @@
       },
       "provider": "gemini",
       "preview": {
-        "headline": "Hurricanes Host Fatigued Bruins in Clash of Contrasting Analytics",
-        "summary": "The Boston Bruins travel to Raleigh to face the red-hot Carolina Hurricanes on December 13, 2026. The Hurricanes enter on a three-game winning streak and hold a rest advantage, while the Bruins play the backend of a heavy schedule.",
-        "away_analysis": "The Bruins arrive facing significant fatigue, playing their third game in four days with zero days of rest. Boston struggles to control play at even strength, ranking 22nd in expected goals percentage (47.5%) and 26th in high-danger chance share (46.12%). DiPietro provides a bright spot with a strong 8th-ranked GSAx over his last 20 games, which will be vital behind a defense allowing 2.79 expected goals against per 60.",
-        "home_analysis": "Carolina is a juggernaut in possession, pacing the NHL with a 57.25% Corsi For rate and 68.5% goals for percentage. The Hurricanes generate waves of offense at 3.5 expected goals per 60 (1st) while suppressing chances effectively. Backed by Kochetkov's stellar 4th-ranked GSAx over his last 20 appearances and a top-five penalty kill, Carolina dominates the analytical profile of this matchup.",
+        "headline": "Hurricanes Host Fatigued Bruins in Metropolitan Clash",
+        "summary": "The Carolina Hurricanes put their three-game winning streak on the line against a Boston Bruins squad playing the second half of a back-to-back set. Carolina enters with top-tier possession metrics and rest advantage, while Boston looks to overcome a difficult scheduling spot.",
+        "away_analysis": "The Bruins enter this matchup facing severe schedule pressure, playing their third game in four days with zero days of rest. Boston sits in the bottom third of the league across most driving metrics, including a 46.76 expected goals percentage and a 40.68 goals-for percentage. DiPietro will need a standout performance in net to counter Carolina's relentless attack, especially with the Bruins struggling to generate high-danger looks at just 46.7%.",
+        "home_analysis": "The Hurricanes are an absolute juggernaut under the hood, leading the NHL in Corsi For% at 57.77 and expected goals for per 60 minutes. Carolina dominates possession and chance suppression, ranking second in expected goals percentage and fourth in high-danger chance share. With Kochetkov anchoring them from the crease and ranking third in GSAx over his last 20 games, the Hurricanes possess elite advantages across the board.",
         "matchup_edges": [
-          "Carolina commands a massive advantage in territorial play and shot-attempt generation, ranking 1st in Corsi For/60 compared to Boston's 19th.",
-          "The Hurricanes hold a clear rest and scheduling edge, playing with one day of rest while the Bruins are on zero days of rest.",
-          "Carolina features elite special teams synergy, ranking 5th on the power play and 4th on the penalty kill."
+          "Carolina dominates possession, ranking 1st in Corsi For% and 1st in Corsi For/60 compared to Boston's 21st ranking.",
+          "Scheduling mismatch heavily favors the Hurricanes, who enjoy a full day of rest while the Bruins play on zero days rest.",
+          "Carolina holds a major special-teams edge with a top-four penalty kill and top-ten power play against a disciplined Boston team."
         ],
-        "x_factor": "Goaltending workload. With DiPietro playing behind a tired Bruins team on zero days of rest, his recent stellar form will be pushed to the absolute limit against Carolina's relentless attack.",
-        "key_question": "Can the Bruins' disciplined defensive structure and goaltending withstand Carolina's overwhelming possession avalanche?",
-        "quick_takeaway": "Carolina's relentless shot-generation machine and rest advantage create an uphill battle for a fatigued Bruins squad."
+        "x_factor": "Fatigue and schedule density; how long can the weary Bruins legs withstand Carolina's wave-after-wave forecheck?",
+        "key_question": "Can DiPietro steal a game and mask Boston's underlying possession deficits against a relentless Hurricanes attack?",
+        "quick_takeaway": "Carolina's elite possession game and rest advantage make them a formidable test for a fatigued Bruins team playing on zero days of rest."
       }
     },
     {
@@ -37,17 +37,17 @@
       "provider": "gemini",
       "preview": {
         "headline": "Rangers Host Fatigued Blue Jackets in Metropolitan Showdown",
-        "summary": "The Columbus Blue Jackets travel to face the New York Rangers on December 13, 2026, playing on zero days of rest and finishing a heavy stretch of three games in four days. The Rangers hold a rest advantage with one full day off and look to avenge an early-season 1-0 loss to Columbus.",
-        "away_analysis": "The Blue Jackets arrive dealing with severe schedule congestion, playing their third game in four days with zero days of rest following a recent loss. Statistically, Columbus struggles to generate sustained pressure, ranking 28th in expected goals percentage and 29th in high-danger chances percentage. However, they have managed to break even in actual goal share thanks to decent finishing efficiency, though Greaves enters this matchup ranked 29th in GSAx over his last 20 games.",
-        "home_analysis": "The Rangers enter on a one-game winning streak and benefit from a crucial rest advantage over their Metropolitan Division rivals. While New York ranks a modest 20th in expected goals percentage, they possess a significant special teams edge anchored by a top-10 power play and a strong penalty kill ranking sixth in the league. Garand projects to get the nod in net, holding a slight edge in recent GSAx ranking over his counterpart.",
+        "summary": "The New York Rangers return home to face the Columbus Blue Jackets, who wrap up a heavy stretch of three games in four days with zero days of rest.",
+        "away_analysis": "The Blue Jackets arrive dealing with heavy schedule fatigue, having played two games in the last four days and three in the last seven with zero days of rest. Statistically, Columbus struggles to control play, ranking 28th in expected goals percentage (45.84%) and 29th in high-danger chance share (45.34%). Goalie Greaves will also look to find his rhythm behind a defense yielding 2.92 expected goals against per 60 minutes.",
+        "home_analysis": "The Rangers enter with a rest advantage after a full day off following a recent win. While New York ranks a modest 20th in expected goals percentage (47.95%), their special teams provide a clear boost, featuring a top-tier penalty kill operating at 83.17% (6th) and a strong power play at 24.18% (10th). Goaltender Garand anchors the crease against a struggling Columbus attack.",
         "matchup_edges": [
-          "New York holds a major special teams advantage, particularly on the penalty kill ranking 6th compared to Columbus at 23rd.",
-          "The Rangers enjoy a significant rest advantage, playing with one day of rest while the Blue Jackets are on the second half of a back-to-back and their third game in four days.",
-          "New York boasts superior expected goal share metrics, ranking 20th overall compared to Columbus down at 28th."
+          "New York holds a massive special teams advantage, especially on the penalty kill where they rank 6th compared to Columbus at 23rd.",
+          "The Rangers enjoy a significant rest advantage, playing on one day of rest while the Blue Jackets are on the second night of a back-to-back.",
+          "Columbus struggles heavily in chance suppression, ranking 28th in expected goals against per 60."
         ],
-        "x_factor": "Schedule fatigue for the Blue Jackets, who must dig deep on zero days of rest against a rested Rangers squad.",
-        "key_question": "Can the exhausted Blue Jackets sustain enough energy to overcome New York's special teams advantage?",
-        "quick_takeaway": "Rested and dangerous on special teams, the Rangers have a prime opportunity to exploit a fatigued Blue Jackets squad playing their third game in four days."
+        "x_factor": "Schedule fatigue for the Blue Jackets playing their third game in four nights without rest.",
+        "key_question": "Can the Rangers capitalize on their special teams edge and a tired opponent to spark their offense?",
+        "quick_takeaway": "The well-rested Rangers hold a distinct scheduling and special teams advantage over a fatigued Blue Jackets squad playing their third game in four days."
       }
     },
     {
@@ -58,20 +58,20 @@
         "away": "Dostal",
         "home": "Bobrovsky"
       },
-      "provider": "groq",
+      "provider": "gemini",
       "preview": {
-        "headline": "Ducks’ Power‑Play Brilliance vs. Leafs’ Defensive Prowess",
-        "summary": "The Ducks’ league‑leading power play and solid possession give them a clear edge, but the Maple Leafs’ stout penalty kill and low‑risk, high‑danger play could counteract that advantage. With both teams on back‑to‑back nights and no rest, the game will hinge on whether the Ducks can convert their high‑danger chances into real goals or if the Leafs’ defensive discipline will keep the score tight.",
-        "away_analysis": "Anaheim’s 54.75% Corsi For and 62.55 CF/60 rank them in the top three for possession, underscoring a dominant on‑ice presence. Their 33.33% PP% is the best in the league, while a 50.17% HDCF% shows they generate a healthy share of high‑danger chances. The downside is a 75.44% PK% (24th) and a 4.21 penalties/60 (26th), meaning the Ducks’ offensive firepower may be offset by defensive lapses. Dostal’s 80th GSAx rank suggests the goalie has room to improve, but the team’s overall edge in chance creation could be decisive.\n\n",
-        "home_analysis": "Toronto sits near the bottom in possession with a 48.4% CF and 49.62 CF/60 (27th), yet their 53.09% HDCF% and 79.8% PK% (14th) point to a disciplined, defense‑first approach that limits opponents’ high‑risk opportunities. Their 8.02% shooting and 2.35 xGA/60 (7th) indicate strong defensive suppression, but the low shooting percentage could be a vulnerability if the Ducks maintain possession. Bobrovsky’s 64th GSAx rank is respectable, and the Leafs’ balanced penalty kill may keep the Ducks’ power‑play threats in check.\n\n",
+        "headline": "Ducks Visit Maple Leafs in Heavy Schedule Clash",
+        "summary": "The Anaheim Ducks wrap up a grueling stretch of four games in seven days to face a Toronto Maple Leafs squad playing their second game in four days, with both teams entering on zero days of rest.",
+        "away_analysis": "Anaheim drives play exceptionally well, ranking 5th in Corsi For% (54.75%) and 3rd in shot attempts per 60, but their actual goals share lags behind at 20th overall. A lethal power play clicking at 33.3% anchors the attack, though a 24th-ranked penalty kill and heavy schedule fatigue pose defensive risks for Dostal.",
+        "home_analysis": "Toronto struggles to control overall shot attempts, sitting 23rd in Corsi For%, but they punch above their weight in high-danger chance creation with a 10th-ranked HDCF%. While their offense ranks 26th in expected goals per 60, a solid defensive suppression unit (7th in expected goals against) keeps them competitive.",
         "matchup_edges": [
-          "Anaheim’s league‑rank 1 PP% vs. Toronto’s 7th PP% gives the Ducks a clear special‑teams advantage",
-          "Anaheim’s 54.75% CF% outpaces Toronto’s 48.4% CF%, suggesting the Ducks will control the puck majority of the game",
-          "Toronto’s 79.8% PK% (14th) vs. Anaheim’s 75.44% PK% (24th) could neutralize the Ducks’ power‑play edge"
+          "Anaheim holds a massive territorial advantage in shot generation, ranking 3rd in Corsi For/60 compared to Toronto's 27th-ranked defense suppression by volume.",
+          "The Ducks boast the league's top-ranked power play unit at 33.33%, setting up a special teams battle against Toronto's mid-tier penalty kill.",
+          "Toronto generates quality over quantity, claiming a 10th-ranked high-danger chance share against Anaheim's 15th-ranked mark."
         ],
-        "x_factor": "Anaheim’s high‑danger chances (50.17%) combined with a top‑tier power play may overwhelm Toronto’s defense if the Leafs fail to capitalize on their own high‑danger opportunities.",
-        "key_question": "Can Toronto’s strong penalty kill and defensive discipline shut down Anaheim’s league‑leading power play and possession advantage, or will the Ducks’ high‑danger chances translate into a decisive goal differential?",
-        "quick_takeaway": "Anaheim’s possession and power‑play dominance give them the edge, but Toronto’s solid penalty kill and defensive focus could keep the game tight."
+        "x_factor": "Schedule fatigue heavily favors the rested legs of Toronto, while Anaheim plays their fourth game in a compressed seven-day window.",
+        "key_question": "Can the high-volume Anaheim offense solve Toronto's tighter defensive structure despite playing on zero days of rest?",
+        "quick_takeaway": "Anaheim brings elite shot-generation volume and the league's top power play into Toronto, but heavy schedule fatigue could level the playing field against a defensively sound Maple Leafs side."
       }
     },
     {
@@ -82,20 +82,20 @@
         "away": "Hildeby",
         "home": "Binnington"
       },
-      "provider": "groq",
+      "provider": "gemini",
       "preview": {
-        "headline": "Lightning vs. Blues: Possession Powerhouse vs. High‑Scoring Clout",
-        "summary": "The Lightning’s dominance in Corsi and expected‑goals gives them a clear possession edge, but the Blues’ elite shooting percentage and recent goal surge could offset that advantage. Both teams are on losing streaks and playing back‑to‑back games, making depth and discipline key factors.",
-        "away_analysis": "Lightning’s 56.9% Corsi For and 2.77 xGF/60 rank them near the top of the league, showing they generate and convert high‑quality chances. Their low 6.59% shooting percentage suggests finishing issues, yet their 54.8% HDCF indicates they’re producing the dangerous shots that matter. The Lightning’s penalty kill is solid at 77.5% (20th), but their power play lags at 17.7% (28th). With Hildeby’s 65th GSAx ranking, the netminder has room to improve but is not a glaring weakness.",
-        "home_analysis": "The Blues lead the league in shooting at 13.29% and have a 53.5% GF%, showing they’re converting more of their chances than the Lightning. Their 2.67 xGF/60 and 48.1% HDCF rank them in the middle, indicating solid chance creation but not elite. Defense is a concern: 61.99 CA/60 (30th) and 3.11 xGA/60 (32nd) expose a porous back‑end. Their penalty kill is strong at 77.5% (19th), and they draw 3.12 penalties per 60 (4th), a discipline advantage over the Lightning’s 3.63 per 60.",
+        "headline": "Tampa Bay Lightning at St. Louis Blues Preview",
+        "summary": "The Tampa Bay Lightning visit the St. Louis Blues on December 13, 2026, featuring a fascinating clash between a dominant possession team suffering from poor finishing and a St. Louis squad riding high-end shooting efficiency despite rough underlying metrics.",
+        "away_analysis": "The Lightning are driving play at an elite level, ranking 2nd in Corsi For percentage (56.9%) and 4th in Expected Goals percentage (56.31%). However, a brutal four-game losing streak is heavily influenced by a league-worst 6.59% shooting percentage that has tanked their actual Goals For percentage to 26th overall. With zero days of rest and a heavy recent workload, Tampa Bay needs their overwhelming chance generation to finally translate to the scoreboard.",
+        "home_analysis": "The Blues sit at the opposite end of the analytical spectrum, leaning on a scorching 13.29% shooting percentage (4th in the league) to mask a poor 27th-ranked expected goals share and a 32nd-ranked expected goals against rate. Playing on the second half of a back-to-back with zero days of rest following a busy stretch, St. Louis will need Jordan Binnington to withstand a relentless Tampa Bay attack. Their discipline remains a major asset, taking the 4th-fewest penalties per 60 minutes.",
         "matchup_edges": [
-          "Lightning’s possession advantage could force the Blues into a defensive role, giving the Lightning more power‑play opportunities.",
-          "Blues’ high shooting percentage could capitalize on any Lightning finishing lapses and create counter‑attack chances.",
-          "Both teams are on back‑to‑back nights with no rest; the team with deeper depth may weather the fatigue better."
+          "Lightning hold a massive territorial advantage, ranking 2nd in Corsi For % against a Blues team ranking 28th.",
+          "Blues boast a lethal finishing edge, sitting 4th in shooting percentage compared to the Lightning's 31st-ranked conversion rate.",
+          "St. Louis maintains strong defensive discipline, taking the 4th-fewest penalties per 60 in the league."
         ],
-        "x_factor": "The key differential will be whether the Lightning can translate their possession into goals or whether the Blues’ lethal shooting can overcome the Lightning’s defensive edge.",
-        "key_question": "Will the Lightning’s possession advantage outweigh the Blues’ superior shooting efficiency in this back‑to‑back matchup?",
-        "quick_takeaway": "Lightning’s control of the puck vs. Blues’ deadly shooting—depth and discipline will decide."
+        "x_factor": "Shooting luck versus regression: can Tampa Bay finally capitalize on their abundant high-danger chances, or will St. Louis continue to defy poor possession metrics through elite finishing?",
+        "key_question": "How will both fatigued squads manage the heavy legs of playing their second game with zero days of rest?",
+        "quick_takeaway": "Tampa Bay dominates possession and chance generation while struggling to finish, whereas St. Louis relies on unsustainable shooting efficiency to survive heavy defensive pressure."
       }
     }
   ]
