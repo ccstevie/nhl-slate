@@ -1,101 +1,196 @@
 {
-  "generated_at": "2026-12-16T17:41:56.293160+00:00",
+  "generated_at": "2026-12-17T23:12:31.578225+00:00",
   "model": "multi-provider",
   "games": [
     {
-      "game_date": "2026-12-16",
-      "away_team": "Rangers",
-      "home_team": "Flyers",
+      "game_date": "2026-12-17",
+      "away_team": "Red Wings",
+      "home_team": "Capitals",
       "goalies": {
-        "away": "Garand",
-        "home": "Woll"
+        "away": "Postava",
+        "home": "Thompson"
       },
       "provider": "gemini",
       "preview": {
-        "headline": "Rangers Visit Flyers on Second Half of Back-to-Back",
-        "summary": "The New York Rangers travel to Philadelphia to take on the Flyers on Tuesday night, looking to extend a three-game winning streak despite playing on zero days of rest. Philadelphia enters with a two-game win streak and the rest advantage, hosting a Metropolitan Division rival they last met in November.",
-        "away_analysis": "The Rangers bring a modest three-game win streak into enemy territory, but underlying metrics suggest they have battled some severe finishing woes. Ranking 31st in goals for percentage at 40.38% despite hovering around 21st in expected goals percentage, New York is dragged down by a lowly 7.72% shooting percentage. However, their penalty kill remains a legitimate weapon at sixth overall, offering stability even on a tight schedule.",
-        "home_analysis": "The Flyers counter with a rest advantage and a more clinical finishing touch, converting at a 10.92% shooting clip to prop up a 16th-ranked goals-for percentage. Philadelphia generates decent expected danger with a top-ten expected goals rate per 60 minutes, though their defensive suppression leaves room for improvement. Special teams could be an area of vulnerability, as their 19th-ranked penalty kill matches up against a competent Rangers power play.",
+        "headline": "Capitals Seek Sixth Straight Win Against Underlying-Strong Red Wings",
+        "summary": "The Washington Capitals enter this matchup riding a five-game win streak, matching up against a Detroit Red Wings squad that generates strong underlying possession metrics but struggles mightily to convert chances into actual goals.",
+        "away_analysis": "The Red Wings drive play effectively, ranking 9th in Corsi For% (52.65%) and 7th in high-danger chance share (52.97%), alongside an elite 5th-ranked expected goals for rate at 2.81 per 60. However, a glaring 28th-ranked shooting percentage of 7.5% drags their actual goals for percentage down to 29th (41.18%), creating a massive chasm between process and results. Goalie Postava holds the 19th rank in GSAx over his last 20 games.",
+        "home_analysis": "The Capitals are firing on all cylinders with a five-game win streak, backed by top-tier metrics across the board including 4th-ranked Corsi For% (54.61%) and expected goals% (56.16%). Washington suppresses chances brilliantly, conceding just 2.34 expected goals against per 60 (5th) while maintaining an efficient 11.15 shooting percentage. Goalie Thompson enters with a 54th-ranked GSAx over his last 20 games.",
         "matchup_edges": [
-          "New York holds a distinct special teams advantage with their sixth-ranked penalty kill against Philadelphia's 19th-ranked unit.",
-          "Philadelphia boasts a superior shooting percentage and better rest conditions, playing with a full day off.",
-          "Both teams sit evenly in high-danger chance share, setting up a tightly contested battle at five-on-five."
+          "Capitals boast superior defensive suppression, ranking 4th in Corsi Against/60 and 5th in expected goals against per 60.",
+          "Detroit drives exceptional play-play volume, sitting 7th in Corsi For/60 and high-danger chance share.",
+          "A massive finishing disparity separates the two, with Washington converting at a healthy 11.15% shooting rate compared to Detroit's stagnant 7.5% clip."
         ],
-        "x_factor": "Fatigue and schedule density heavily favor the rested Flyers against a Rangers team playing their second game in two days.",
-        "key_question": "Can the Rangers finally unlock their underlying offensive potential against a vulnerable Philadelphia penalty kill, or will heavy legs catch up to them?",
-        "quick_takeaway": "The Rangers own the special teams edge, but a rest advantage and sharper finishing give the Flyers an opening on home ice."
+        "x_factor": "Detroit's finishing luck; if the Red Wings can finally align their strong expected goal generation with actual goals, they can pressure Washington's defense.",
+        "key_question": "Can the Red Wings breakthrough Washington's stingy defensive structure, or will the Capitals' high-end efficiency extend their winning streak to six games?",
+        "quick_takeaway": "Detroit dominates possession and chance generation but can't buy a goal, while Washington combines elite underlying metrics with lethal finishing efficiency."
       }
     },
     {
-      "game_date": "2026-12-16",
-      "away_team": "Canucks",
-      "home_team": "Ducks",
+      "game_date": "2026-12-17",
+      "away_team": "Blues",
+      "home_team": "Bruins",
       "goalies": {
-        "away": "Merilinen",
-        "home": "Dostal"
+        "away": "Hofer",
+        "home": "Swayman"
       },
       "provider": "gemini",
       "preview": {
-        "headline": "Canucks Seek Redemption Against High-Flying Ducks in Anaheim",
-        "summary": "The Vancouver Canucks travel south to face the Anaheim Ducks, looking to reverse a tough stretch of underlying play and avenge an earlier 5-4 home loss to the Ducks on November 3. Anaheim enters with a rest advantage and elite possession metrics, while Vancouver battles severe finishing and special teams woes.",
-        "away_analysis": "The Canucks are mired in difficult underlying trends, ranking 30th in both expected goals percentage (43.12%) and high-danger chance share (43.46%). Their offensive attack has struggled mightily, sitting dead last with a 2.06 expected goals for per 60 rate and a league-worst 57.8% penalty kill. Compounding these issues is a brutal shooting percentage of 6.77% (ranked 30th), leaving goaltender Merilinen under immense pressure behind a struggling defensive structure.",
-        "home_analysis": "The Ducks boast strong territorial control, ranking 5th in Corsi For% (53.78%) and 3rd in shot attempts generated per 60 minutes. Their power play is a lethal weapon, leading the entire NHL with a 32.71% conversion rate. While their penalty kill and high-danger chance rates sit in the bottom half of the league, Anaheim's ability to heavily tilt the ice at five-on-five gives them a structural advantage.",
+        "headline": "Blues Visit Bruins with Underlying Metrics Pointing to a Tight Battle",
+        "summary": "The St. Louis Blues visit the Boston Bruins on December 17, 2026, looking to snap a four-game losing streak. Both teams enter on identical rest with one full calendar day off and heavy recent schedules featuring four games in the last seven days.",
+        "away_analysis": "The Blues ride a four-game losing streak into Boston, heavily reliant on high-end finishing to offset poor possession metrics. St. Louis ranks 29th in Corsi For% (45.35%) and 31st in expected goals against per 60, but compensates with the league's 4th-best shooting percentage (13.02%) to maintain a solid 9th-ranked goals-for percentage. Goalie Hofer brings elite recent form into the matchup, sitting 1st in GSAx over his last 20 games.",
+        "home_analysis": "The Bruins look to build on a recent win despite hovering near the bottom of the league in several underlying categories. Boston ranks 28th in expected goals percentage (45.35%) and 25th in actual goals-for percentage, struggling to generate sustained offensive pressure with the 25th-ranked expected goals for per 60. Goalie Swayman holds a 49th-rank in GSAx over his last 20 games, giving the Blues a notable edge in recent netminding performance.",
         "matchup_edges": [
-          "Anaheim holds a massive advantage on the power play, ranking 1st in the league against Vancouver's league-worst 32nd-ranked penalty kill.",
-          "The Ducks control the flow of play significantly better, holding a 5th-ranked Corsi For% compared to Vancouver's 20th-ranked possession numbers.",
-          "Anaheim enjoys a rest advantage with two full days off, while the Canucks play their third game in four nights."
+          "St. Louis holds a massive advantage in recent goaltending with Hofer ranking 1st in GSAx compared to Swayman at 49th.",
+          "The Blues boast elite finishing capability, ranking 4th in shooting percentage against a Boston defense allowing high volume.",
+          "Both teams struggle to control play, but Boston yields slightly better underlying defensive suppression metrics."
         ],
-        "x_factor": "Special teams execution, specifically whether Vancouver can somehow survive playing shorthanded against the NHL's top-ranked power play.",
-        "key_question": "Can the Canucks find any finishing spark to support their defense, or will the Ducks' dominant shot-generation overwhelm Vancouver's tired legs?",
-        "quick_takeaway": "Anaheim's elite possession game and top-ranked power play make them clear favorites against a fatigued and offensively challenged Canucks squad."
+        "x_factor": "Goaltending disparity, specifically Hofer's red-hot recent form versus Swayman's struggles to find consistency.",
+        "key_question": "Can the Blues lean on their high shooting percentage and elite goaltending to overcome poor possession metrics and snap their losing skid?",
+        "quick_takeaway": "Hofer's elite recent goaltending gives the Blues a vital backbone, but both teams must overcome severe possession struggles to dictate play."
       }
     },
     {
-      "game_date": "2026-12-16",
-      "away_team": "Islanders",
-      "home_team": "Avalanche",
+      "game_date": "2026-12-17",
+      "away_team": "Flames",
+      "home_team": "Lightning",
       "goalies": {
-        "away": "Varlamov",
-        "home": "Nabokov"
+        "away": "Wolf",
+        "home": "Hildeby"
       },
       "provider": "gemini",
       "preview": {
-        "headline": "Avalanche Host Islanders on Tuesday Night",
-        "summary": "The Colorado Avalanche return home to host the New York Islanders, looking to snap a three-game skid while facing an Islanders squad playing its third game in seven days with zero days of rest.",
-        "away_analysis": "The Islanders control shot volume well, ranking 11th in Corsi For% and 4th in Corsi For per 60, but struggle mightily to finish, sitting 30th in shooting percentage at 6.77% and 27th in high-danger chance share. New York leans heavily on an elite penalty kill that ranks 4th in the league and stellar recent goaltending from Varlamov, who ranks 8th in GSAx over his last 20 games.",
-        "home_analysis": "The Avalanche dominate possession and chance generation, ranking 2nd in expected goals percentage and 3rd in high-danger chance share while leading the league in Corsi For per 60. Despite a current three-game losing streak, Colorado's underlying metrics remain exceptional across the board, backed by a dangerous power play clicking at 23.08%.",
+        "headline": "Lightning Look to Translate Elite Shot Control Against High-Octane Flames Attack",
+        "summary": "The Tampa Bay Lightning return home to host the Calgary Flames on December 17, 2026, featuring a sharp contrast between Tampa's elite defensive suppression and Calgary's high-event pace. Both squads enter on short streaks after playing heavily congested schedules over the past week.",
+        "away_analysis": "The Flames arrive riding a two-game losing streak despite a hectic stretch that includes three games in the last seven days. While Calgary ranks a stellar 4th in expected goals for per 60, their defensive metrics are deeply concerning, sitting 30th in both Corsi against and expected goals against per 60. Wolf projects to get the nod in net, looking to stabilize a backend that surrenders high-danger chances at a 28th-ranked clip.",
+        "home_analysis": "The Lightning are also managing heavy fatigue, having played four games in the last seven days, but they boast elite territorial dominance. Tampa Bay paces the league in Corsi for percentage and Corsi against per 60, controlling the flow of play with suffocating defensive suppression. Hildeby is expected in goal for a Lightning side whose underlying expected goal metrics suggest they are due for positive regression given their current low actual goal share.",
         "matchup_edges": [
-          "Colorado holds a massive territorial advantage, ranking 2nd in expected goals percentage compared to New York at 18th.",
-          "The Islanders feature a top-tier penalty kill ranking 4th in the league, offering a strong counter to Colorado's 11th-ranked power play.",
-          "New York enters on zero days of rest and playing its third game in four days, while Colorado enjoys a rest advantage."
+          "Tampa Bay holds a massive territorial advantage, ranking 1st in Corsi For % and Corsi Against / 60 compared to Calgary's 30th-ranked defensive suppression.",
+          "The Flames bring a surprisingly potent chance-generation engine, ranking 4th in Expected Goals For / 60 against Tampa's 3rd-ranked defensive expected goal rate.",
+          "Both teams enter with identical one-day rest advantages following dense four-game weekly workloads, keeping fatigue levels level."
         ],
-        "x_factor": "Special teams efficiency and whether New York's elite penalty kill can neutralize Colorado's potent power play.",
-        "key_question": "Can the rested Avalanche break out of their slump against a fatigued Islanders team heavily reliant on Varlamov?",
-        "quick_takeaway": "Colorado's overwhelming possession dominance and rest advantage create a tough matchup for a tired Islanders squad leaning on elite goaltending and special teams."
+        "x_factor": "Finishing talent and puck luck; both clubs rank near the bottom of the league in shooting percentage despite generating respectable scoring opportunities.",
+        "key_question": "Can Calgary's high-volume chance creation punch through Tampa Bay's stifling defensive shell?",
+        "quick_takeaway": "Tampa Bay's dominant possession metrics run headlong into a leaky Calgary defense that bleeds scoring opportunities at an alarming rate."
       }
     },
     {
-      "game_date": "2026-12-16",
-      "away_team": "Sharks",
-      "home_team": "Golden Knights",
+      "game_date": "2026-12-17",
+      "away_team": "Kings",
+      "home_team": "Penguins",
       "goalies": {
-        "away": "Askarov",
-        "home": "Hart"
+        "away": "Kuemper",
+        "home": "Murashov"
       },
       "provider": "gemini",
       "preview": {
-        "headline": "Golden Knights Host Sharks Looking to Reverse Recent Struggles",
-        "summary": "The Vegas Golden Knights return home with three days of rest to face the San Jose Sharks, who enter on a two-game winning streak. Vegas holds a distinct territorial advantage in this matchup, though both squads have struggled to convert underlying performance into actual goal shares.",
-        "away_analysis": "The Sharks control play reasonably well, ranking 12th in expected goals percentage (51.96%) and 13th in Corsi For percentage. However, a low shooting percentage (8.39%) and a brutal penalty kill sitting at 31st in the league have dragged down their actual goal share. With Askarov holding a 38th-ranked GSAx over his last 20 games, San Jose must stay out of the penalty box to protect their defensive vulnerabilities.",
-        "home_analysis": "Vegas boasts elite defensive suppression, ranking 2nd in expected goals against per 60 and 4th in Corsi against per 60. Their high-danger chance generation is also among the league's best at 4th overall, paired with a dangerous power play clicking at 28.32%. Despite a two-game skid, their underlying metrics vastly outpace their current 22nd-ranked goals-for percentage, pointing toward positive regression.",
+        "headline": "Penguins Host Struggling Kings Looking to Extend Streak",
+        "summary": "The Los Angeles Kings visit the Pittsburgh Penguins on December 17, 2026, looking to snap a three-game losing streak. Both teams enter on identical one-day rest after playing three games in the last seven days.",
+        "away_analysis": "The Kings are dealing with a three-game skid and search for better underlying control, ranking 27th in Corsi For % at 46.24 and 25th in Expected Goals %. Their offense struggles to generate volume, sitting 30th in Expected Goals For per 60, though an above-average 11.11 shooting percentage has helped mask some of those chance-generation flaws.",
+        "home_analysis": "The Penguins bring a two-game winning streak into this matchup, backed by strong underlying metrics that include a 9th-ranked Expected Goals % of 52.64. They generate chances at a high rate, sitting 7th in Expected Goals For per 60, but a modest 8.72 shooting percentage suggests they might be due for better finishing luck if they keep up the pressure.",
         "matchup_edges": [
-          "Vegas owns a massive special teams advantage, particularly on a penalty kill that ranks 8th compared to San Jose's 31st-ranked unit.",
-          "The Golden Knights generate high-danger chances at a high rate, ranking 4th in high-danger chances percentage against San Jose's 19th-ranked defense.",
-          "Vegas enters with a rest advantage of three full calendar days compared to just one day of rest for the Sharks."
+          "Pittsburgh holds a clear edge in territorial control and chance generation, ranking 9th in Expected Goals % compared to Los Angeles at 25th.",
+          "The Penguins boast a superior recent goaltending outlook with Murashov holding a 42nd rank in GSAx over his last 20 games compared to Kuemper at 74th."
         ],
-        "x_factor": "Special teams efficiency, specifically whether San Jose can avoid giving Vegas's elite 3rd-ranked power play extra opportunities.",
-        "key_question": "Can Vegas finally align their elite underlying defensive suppression and high-danger chance share with actual goal results?",
-        "quick_takeaway": "Vegas dominates the underlying shot and chance metrics, but San Jose will look to exploit special teams vulnerabilities and capitalize on the Golden Knights' two-game losing streak."
+        "x_factor": "Can the Kings exploit Pittsburgh's lower shooting percentage and steal a win on the road, or will the Penguins' superior chance generation overwhelm Los Angeles' defense?",
+        "key_question": "Will Darcy Kuemper find his form to help the Kings snap their skid, or will the Penguins' relentless pressure expose Los Angeles' bottom-tier expected goal metrics?",
+        "quick_takeaway": "Pittsburgh holds a significant advantage in underlying metrics and expected goal generation, but Los Angeles will look to lean on opportunistic finishing to reverse their recent slide."
+      }
+    },
+    {
+      "game_date": "2026-12-17",
+      "away_team": "Kraken",
+      "home_team": "Blue Jackets",
+      "goalies": {
+        "away": "Grubauer",
+        "home": "Talbot"
+      },
+      "provider": "gemini",
+      "preview": {
+        "headline": "Kraken Visit Blue Jackets in Battle of Struggling Underlying Metrics",
+        "summary": "The Seattle Kraken hit the road to face the Columbus Blue Jackets, bringing a stark reliance on elite finishing against a heavily challenged Columbus squad mired in a three-game skid. Both teams struggle to control play at even strength, making this an intriguing clash of contrasting conversion rates and recent workloads.",
+        "away_analysis": "The Kraken rank 32nd in Corsi For% (43.29%) and expected goals share, consistently getting out-attempted and hemmed into their own zone. However, they boast the league's top shooting percentage at 14.62%, which fuels an above-average goals-for rate that masks their underlying chance suppression struggles. In net, Grubauer holds a 32nd-ranked GSAx over his last 20 appearances, adding pressure to an already fragile defensive structure.",
+        "home_analysis": "The Blue Jackets enter on a three-game losing streak while wrapping up a heavy stretch of four games in the last seven days. While Columbus ranks 25th in Corsi For% (46.91%) and 29th in expected goals percentage, they hold a slight territorial edge over Seattle's low-water-mark possession metrics. Cam Talbot provides a stabilizing presence with a 12th-ranked GSAx over his last 20 games, offering Columbus a clear edge in net.",
+        "matchup_edges": [
+          "Seattle possesses a massive finishing advantage, leading the NHL in shooting percentage while Columbus ranks 20th.",
+          "Columbus holds a significant edge in recent goaltending performance, with Talbot ranking 12th in GSAx compared to Grubauer at 32nd.",
+          "The Blue Jackets generate slightly better shot-attempt and high-danger chance shares than the bottom-dwelling Kraken metrics."
+        ],
+        "x_factor": "Can Seattle's unsustainable shooting percentage continue to bail out their league-worst possession numbers?",
+        "key_question": "Will the Blue Jackets' heavy schedule fatigue catch up to them, or can Cam Talbot neutralize Seattle's high-efficiency offense?",
+        "quick_takeaway": "Seattle's league-leading shooting percentage clashes with Columbus's superior goaltending in a matchup of teams desperate to flip negative underlying trends."
+      }
+    },
+    {
+      "game_date": "2026-12-17",
+      "away_team": "Maple Leafs",
+      "home_team": "Devils",
+      "goalies": {
+        "away": "Stolarz",
+        "home": "Hellebuyck"
+      },
+      "provider": "gemini",
+      "preview": {
+        "headline": "Devils Host Maple Leafs Seeking Sweep of Season Series",
+        "summary": "The New Jersey Devils host the Toronto Maple Leafs on December 17, 2026, looking to build on their previous 4-0 victory on November 8. Both teams enter on short losing streaks, with 1 day of rest apiece.",
+        "away_analysis": "The Maple Leafs sit lower in possession metrics, ranking 26th in Corsi For % at 46.8 and 28th in expected goals for per 60. However, they boast a solid 13th-ranked high danger chances percentage at 51.64 and lean on strong defensive suppression, ranking 8th in expected goals against per 60. Stolarz anchors the net with an 18th-ranked GSAx over his last 20 games.",
+        "home_analysis": "The Devils drive play more effectively, holding an edge in Corsi For % at 12th in the league and generating high-volume offense at 9th in Corsi For per 60. They have capitalized on their chances at an elite rate, sitting 2nd in shooting percentage and 3rd in goals for percentage. Hellebuyck provides stability between the pipes, coming in with a strong 9th-ranked GSAx over his last 20 appearances.",
+        "matchup_edges": [
+          "Devils hold a clear advantage in shot-generation volume and overall possession control.",
+          "Devils boast elite finishing efficiency, ranking 2nd in shooting percentage compared to Toronto's 19th-ranked mark.",
+          "Devils hold a slight edge in recent goaltending performance based on Hellebuyck's 9th-ranked GSAx over his last 20 games."
+        ],
+        "x_factor": "Devils shooting percentage efficiency versus Maple Leafs defensive suppression.",
+        "key_question": "Can Toronto generate enough offense against a stingy New Jersey defense to break their two-game losing skid?",
+        "quick_takeaway": "The Devils control possession and finish at an elite clip, while the Maple Leafs look to rely on high-danger efficiency and sound defensive suppression to flip the script from their November meeting."
+      }
+    },
+    {
+      "game_date": "2026-12-17",
+      "away_team": "Stars",
+      "home_team": "Oilers",
+      "goalies": {
+        "away": "DeSmith",
+        "home": "Levi"
+      },
+      "provider": "gemini",
+      "preview": {
+        "headline": "Oilers Host Stars in Clash of Defensive Suppressors",
+        "summary": "The Dallas Stars visit the Edmonton Oilers for a matchup featuring two tight-checking squads that excel at suppressing shot attempts but struggle to generate consistent expected-goal volume.",
+        "away_analysis": "The Stars rely heavily on elite defensive suppression, ranking 2nd in Corsi Against per 60 to compensate for a modest 23rd-ranked expected goals percentage. Their 10th-ranked goals percentage is heavily propelled by a scorching 11.93 shooting percentage that ranks 6th in the league. With DeSmith projected in net carrying a 64th-ranked GSAx over his last 20 games, Dallas will need that shooting efficiency to hold up.",
+        "home_analysis": "The Oilers boast strong defensive metrics, anchoring themselves with the 5th-best Corsi Against per 60 and 7th-best expected goals against per 60. However, their actual goals percentage sits down at 19th due to an underperforming 8.68 shooting percentage. Levi provides a major structural boost between the pipes, anchoring Edmonton with an 8th-ranked GSAx over his last 20 appearances.",
+        "matchup_edges": [
+          "Edmonton holds a clear edge in recent goaltending form with Levi ranking 8th in GSAx compared to DeSmith at 64th.",
+          "Dallas brings superior finishing talent, sitting 6th in shooting percentage while Edmonton ranks 23rd.",
+          "Both teams feature elite shot suppression, with Dallas ranking 2nd and Edmonton 5th in Corsi Against per 60."
+        ],
+        "x_factor": "Goaltending disparity, specifically Levi's ability to lock down the crease against a Dallas offense that punches above its expected-goal weight class.",
+        "key_question": "Can Edmonton's lower-converting offense break through a stingy Dallas defensive shell?",
+        "quick_takeaway": "This low-event matchup pits two elite shot-suppressing teams against one another, turning goaltending and finishing efficiency into the ultimate difference-makers."
+      }
+    },
+    {
+      "game_date": "2026-12-17",
+      "away_team": "Hurricanes",
+      "home_team": "Mammoth",
+      "goalies": {
+        "away": "Bussi",
+        "home": "Vejmelka"
+      },
+      "provider": "gemini",
+      "preview": {
+        "headline": "Red-Hot Hurricanes Roll Into Utah to Face Heavy Schedule Mammoth",
+        "summary": "The surging Carolina Hurricanes bring a five-game winning streak into Utah to face a Mammoth squad wrapping up a heavy stretch of four games in seven days.",
+        "away_analysis": "The Hurricanes are an absolute machine at controlling play, pacing the league in Corsi For per 60 and expected goals for per 60 while ranking second in overall Corsi share. They drive play effectively with elite chance generation, though their 15th-ranked expected goals against per 60 suggests occasional defensive leakage that their dominant puck possession usually masks.",
+        "home_analysis": "The Mammoth hold a respectable 10th-ranked expected goals percentage and suppress scoring chances decently well, ranking 10th in expected goals against per 60. However, their actual results lag behind underlying metrics as they sit 17th in goals for percentage, hindered by an offense that ranks 19th in shot-attempt generation.",
+        "matchup_edges": [
+          "Carolina owns a massive possession and chance-generation advantage, leading the league in Corsi For per 60 while Utah ranks 19th.",
+          "The Hurricanes enter on a five-game winning streak, whereas the Mammoth are playing their fourth game in seven days.",
+          "Utah holds a slight defensive suppression edge with a 10th-ranked expected goals against per 60 compared to Carolina's 15th-ranked mark."
+        ],
+        "x_factor": "Goalie performance, as both Bussi and Vejmelka look to steady their respective crease amid differing recent defensive workloads.",
+        "key_question": "Can Utah's disciplined structural defense slow down Carolina's relentless shot volume and high-octane forecheck?",
+        "quick_takeaway": "Carolina's elite shot-generation engine faces a tired Utah team trying to grind out a result through disciplined defense."
       }
     }
   ]
