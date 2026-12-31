@@ -1,183 +1,294 @@
 {
-  "generated_at": "2026-12-30",
+  "generated_at": "2026-12-31",
   "games": [
     {
-      "game_date": "2026-12-30",
+      "game_date": "2026-12-31",
       "away_team": {
-        "team": "Capitals",
-        "team_abbrev": "WSH",
-        "current_streak": "W3",
-        "games_last_4_days": 2,
-        "games_last_7_days": 2,
-        "rest_days": 1,
-        "previous_head_to_head": null
-      },
-      "home_team": {
-        "team": "Islanders",
-        "team_abbrev": "NYI",
-        "current_streak": "W1",
-        "games_last_4_days": 2,
-        "games_last_7_days": 2,
-        "rest_days": 2,
-        "previous_head_to_head": null
-      },
-      "goalies": {
-        "away": "Thompson",
-        "home": "Sorokin"
-      }
-    },
-    {
-      "game_date": "2026-12-30",
-      "away_team": {
-        "team": "Sabres",
-        "team_abbrev": "BUF",
-        "current_streak": "L1",
-        "games_last_4_days": 2,
+        "team": "Penguins",
+        "team_abbrev": "PIT",
+        "current_streak": "L3",
+        "games_last_4_days": 1,
         "games_last_7_days": 2,
         "rest_days": 1,
         "previous_head_to_head": {
-          "date": "2026-11-21",
-          "game_id": 2026020361,
-          "opponent": "FLA",
-          "venue": "Away",
+          "date": "2026-11-14",
+          "game_id": 2026020317,
+          "opponent": "OTT",
+          "venue": "Home",
           "result": "L",
           "streak_result": "L",
-          "goals_for": 3,
+          "goals_for": 1,
           "goals_against": 4
         }
       },
       "home_team": {
-        "team": "Panthers",
-        "team_abbrev": "FLA",
-        "current_streak": "W2",
+        "team": "Senators",
+        "team_abbrev": "OTT",
+        "current_streak": "W1",
         "games_last_4_days": 2,
         "games_last_7_days": 2,
         "rest_days": 1,
         "previous_head_to_head": {
-          "date": "2026-11-21",
-          "game_id": 2026020361,
-          "opponent": "BUF",
-          "venue": "Home",
+          "date": "2026-11-14",
+          "game_id": 2026020317,
+          "opponent": "PIT",
+          "venue": "Away",
           "result": "W",
           "streak_result": "W",
           "goals_for": 4,
-          "goals_against": 3
+          "goals_against": 1
         }
       },
       "goalies": {
-        "away": "Luukkonen",
-        "home": "Markstrom"
+        "away": "Silovs",
+        "home": "Ullmark"
       }
     },
     {
-      "game_date": "2026-12-30",
+      "game_date": "2026-12-31",
       "away_team": {
-        "team": "Oilers",
-        "team_abbrev": "EDM",
-        "current_streak": "L1",
+        "team": "Hurricanes",
+        "team_abbrev": "CAR",
+        "current_streak": "W3",
         "games_last_4_days": 2,
-        "games_last_7_days": 2,
+        "games_last_7_days": 3,
         "rest_days": 1,
         "previous_head_to_head": null
       },
       "home_team": {
-        "team": "Bruins",
-        "team_abbrev": "BOS",
-        "current_streak": "W2",
+        "team": "Red Wings",
+        "team_abbrev": "DET",
+        "current_streak": "L1",
         "games_last_4_days": 2,
-        "games_last_7_days": 2,
-        "rest_days": 2,
+        "games_last_7_days": 3,
+        "rest_days": 1,
         "previous_head_to_head": null
       },
       "goalies": {
-        "away": "Levi",
-        "home": "DiPietro"
+        "away": "Kochetkov",
+        "home": "Postava"
       }
     },
     {
-      "game_date": "2026-12-30",
+      "game_date": "2026-12-31",
       "away_team": {
-        "team": "Kraken",
-        "team_abbrev": "SEA",
-        "current_streak": "W1",
-        "games_last_4_days": 1,
-        "games_last_7_days": 1,
-        "rest_days": 0,
+        "team": "Canadiens",
+        "team_abbrev": "MTL",
+        "current_streak": "L1",
+        "games_last_4_days": 2,
+        "games_last_7_days": 3,
+        "rest_days": 1,
         "previous_head_to_head": {
-          "date": "2026-11-19",
-          "game_id": 2026020357,
-          "opponent": "VAN",
+          "date": "2026-12-02",
+          "game_id": 2026020445,
+          "opponent": "TBL",
           "venue": "Home",
-          "result": "W",
-          "streak_result": "W",
-          "goals_for": 5,
-          "goals_against": 1
+          "result": "L",
+          "streak_result": "L",
+          "goals_for": 1,
+          "goals_against": 2
         }
       },
       "home_team": {
-        "team": "Canucks",
-        "team_abbrev": "VAN",
+        "team": "Lightning",
+        "team_abbrev": "TBL",
+        "current_streak": "L5",
+        "games_last_4_days": 2,
+        "games_last_7_days": 3,
+        "rest_days": 1,
+        "previous_head_to_head": {
+          "date": "2026-12-02",
+          "game_id": 2026020445,
+          "opponent": "MTL",
+          "venue": "Away",
+          "result": "W",
+          "streak_result": "W",
+          "goals_for": 2,
+          "goals_against": 1
+        }
+      },
+      "goalies": {
+        "away": "Fowler",
+        "home": "Vasilevskiy"
+      }
+    },
+    {
+      "game_date": "2026-12-31",
+      "away_team": {
+        "team": "Capitals",
+        "team_abbrev": "WSH",
+        "current_streak": "W4",
+        "games_last_4_days": 2,
+        "games_last_7_days": 3,
+        "rest_days": 0,
+        "previous_head_to_head": {
+          "date": "2026-12-26",
+          "game_id": 2026020605,
+          "opponent": "CBJ",
+          "venue": "Home",
+          "result": "W",
+          "streak_result": "W",
+          "goals_for": 6,
+          "goals_against": 4
+        }
+      },
+      "home_team": {
+        "team": "Blue Jackets",
+        "team_abbrev": "CBJ",
+        "current_streak": "W1",
+        "games_last_4_days": 2,
+        "games_last_7_days": 3,
+        "rest_days": 1,
+        "previous_head_to_head": {
+          "date": "2026-12-26",
+          "game_id": 2026020605,
+          "opponent": "WSH",
+          "venue": "Away",
+          "result": "L",
+          "streak_result": "L",
+          "goals_for": 4,
+          "goals_against": 6
+        }
+      },
+      "goalies": {
+        "away": "Lindgren",
+        "home": "Greaves"
+      }
+    },
+    {
+      "game_date": "2026-12-31",
+      "away_team": {
+        "team": "Blues",
+        "team_abbrev": "STL",
         "current_streak": "L2",
         "games_last_4_days": 2,
         "games_last_7_days": 2,
         "rest_days": 1,
         "previous_head_to_head": {
-          "date": "2026-11-19",
-          "game_id": 2026020357,
-          "opponent": "SEA",
-          "venue": "Away",
-          "result": "L",
-          "streak_result": "L",
-          "goals_for": 1,
-          "goals_against": 5
-        }
-      },
-      "goalies": {
-        "away": "Daccord",
-        "home": "Merilinen"
-      }
-    },
-    {
-      "game_date": "2026-12-30",
-      "away_team": {
-        "team": "Maple Leafs",
-        "team_abbrev": "TOR",
-        "current_streak": "W1",
-        "games_last_4_days": 2,
-        "games_last_7_days": 2,
-        "rest_days": 0,
-        "previous_head_to_head": {
-          "date": "2026-11-19",
-          "game_id": 2026020347,
-          "opponent": "LAK",
+          "date": "2026-10-22",
+          "game_id": 2026020160,
+          "opponent": "VGK",
           "venue": "Home",
-          "result": "OTL",
-          "streak_result": "L",
-          "goals_for": 3,
-          "goals_against": 4
+          "result": "W",
+          "streak_result": "W",
+          "goals_for": 6,
+          "goals_against": 2
         }
       },
       "home_team": {
-        "team": "Kings",
-        "team_abbrev": "LAK",
-        "current_streak": "W3",
+        "team": "Golden Knights",
+        "team_abbrev": "VGK",
+        "current_streak": "W1",
+        "games_last_4_days": 2,
+        "games_last_7_days": 3,
+        "rest_days": 1,
+        "previous_head_to_head": {
+          "date": "2026-10-22",
+          "game_id": 2026020160,
+          "opponent": "STL",
+          "venue": "Away",
+          "result": "L",
+          "streak_result": "L",
+          "goals_for": 2,
+          "goals_against": 6
+        }
+      },
+      "goalies": {
+        "away": "Hofer",
+        "home": "Hart"
+      }
+    },
+    {
+      "game_date": "2026-12-31",
+      "away_team": {
+        "team": "Avalanche",
+        "team_abbrev": "COL",
+        "current_streak": "W1",
         "games_last_4_days": 2,
         "games_last_7_days": 2,
         "rest_days": 1,
         "previous_head_to_head": {
-          "date": "2026-11-19",
-          "game_id": 2026020347,
-          "opponent": "TOR",
-          "venue": "Away",
-          "result": "W",
-          "streak_result": "W",
-          "goals_for": 4,
+          "date": "2026-12-14",
+          "game_id": 2026020534,
+          "opponent": "UTA",
+          "venue": "Home",
+          "result": "OTL",
+          "streak_result": "L",
+          "goals_for": 2,
           "goals_against": 3
         }
       },
+      "home_team": {
+        "team": "Mammoth",
+        "team_abbrev": "UTA",
+        "current_streak": "W1",
+        "games_last_4_days": 1,
+        "games_last_7_days": 2,
+        "rest_days": 1,
+        "previous_head_to_head": {
+          "date": "2026-12-14",
+          "game_id": 2026020534,
+          "opponent": "COL",
+          "venue": "Away",
+          "result": "W",
+          "streak_result": "W",
+          "goals_for": 3,
+          "goals_against": 2
+        }
+      },
       "goalies": {
-        "away": "Bobrovsky",
-        "home": "Forsberg"
+        "away": "Wedgewood",
+        "home": "Vejmelka"
+      }
+    },
+    {
+      "game_date": "2026-12-31",
+      "away_team": {
+        "team": "Jets",
+        "team_abbrev": "WPG",
+        "current_streak": "L1",
+        "games_last_4_days": 1,
+        "games_last_7_days": 2,
+        "rest_days": 2,
+        "previous_head_to_head": null
+      },
+      "home_team": {
+        "team": "Flames",
+        "team_abbrev": "CGY",
+        "current_streak": "W2",
+        "games_last_4_days": 1,
+        "games_last_7_days": 2,
+        "rest_days": 1,
+        "previous_head_to_head": null
+      },
+      "goalies": {
+        "away": "Skinner",
+        "home": "Wolf"
+      }
+    },
+    {
+      "game_date": "2026-12-31",
+      "away_team": {
+        "team": "Rangers",
+        "team_abbrev": "NYR",
+        "current_streak": "W3",
+        "games_last_4_days": 2,
+        "games_last_7_days": 2,
+        "rest_days": 1,
+        "previous_head_to_head": null
+      },
+      "home_team": {
+        "team": "Stars",
+        "team_abbrev": "DAL",
+        "current_streak": "L2",
+        "games_last_4_days": 2,
+        "games_last_7_days": 2,
+        "rest_days": 1,
+        "previous_head_to_head": null
+      },
+      "goalies": {
+        "away": "Korpisalo",
+        "home": "Oettinger"
       }
     }
   ]

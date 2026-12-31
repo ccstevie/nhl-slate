@@ -1,53 +1,197 @@
 {
-  "generated_at": "2026-12-30T14:51:03.229288+00:00",
+  "generated_at": "2026-12-31T15:01:27.295211+00:00",
   "model": "multi-provider",
   "games": [
     {
-      "game_date": "2026-12-30",
-      "away_team": "Capitals",
-      "home_team": "Islanders",
+      "game_date": "2026-12-31",
+      "away_team": "Penguins",
+      "home_team": "Senators",
       "goalies": {
-        "away": "Thompson",
-        "home": "Sorokin"
+        "away": "Silovs",
+        "home": "Ullmark"
       },
-      "provider": "groq",
+      "provider": "gemini",
       "preview": {
-        "headline": "Capitals’ possession edge vs. Islanders’ defensive grind",
-        "summary": "Washington’s 54.9% Corsi and 61.7% GF% rank in the top five, while New York’s 52.7% Corsi and 46.3% GF% sit near the bottom of the table. The Capitals’ higher expected‑goals per 60 (3.14 vs. 2.65) and strong high‑danger share (58.2% vs. 49.8%) signal a potent offense that can translate chances into points. The Islanders, however, have a solid defensive frame: their 54.1 Corsi‑against per 60 and 2.52 expected‑goals‑against per 60 rank in the top ten, and their goalie Sorokin’s GSAx rank of 6 indicates elite recent performance. The matchup hinges on whether Washington’s possession advantage can overcome New York’s shutdown tactics.\n",
-        "away_analysis": "Washington’s top‑five Corsi and GF% show they dominate the puck and finish well. Their 3.14 expected‑goals per 60 and 58.2% high‑danger share outpace the Isles, suggesting a high‑quality offense. Thompson’s GSAx rank of 48 is modest, but the team’s overall offensive momentum keeps him in the game.\n",
-        "home_analysis": "New York’s defensive numbers are their strongest suit: 54.1 Corsi‑against per 60 and 2.52 expected‑goals‑against per 60 rank in the top ten, and Sorokin’s GSAx rank of 6 signals recent elite goaltending. Their low shooting percentage (6.74%) and 46.3% GF% reflect an emphasis on grinding out low‑scoring games.\n",
+        "headline": "Senators Host Struggling Penguins on New Year's Eve",
+        "summary": "The Ottawa Senators look to build on a one-game winning streak as they welcome the Pittsburgh Penguins to town. Pittsburgh enters this matchup searching for answers amidst a three-game losing skid and persistent possession struggles.",
+        "away_analysis": "The Penguins are mired in a three-game slide and rank 29th in both Corsi For % at 45.71 and high-danger chance share. Their 26th-ranked expected goals for rate points to a sluggish offense, though a strong 11.6% shooting percentage has propped up their actual scoring. Arturs Silovs anchors the crease, looking to steady a team playing on one day of rest.",
+        "home_analysis": "The Senators boast a much stronger actual goal conversion profile, ranking 5th in Goals For % thanks to a lethal 12.1% shooting percentage that ranks 3rd in the league. While their underlying metrics like expected goals percentage sit outside the top 20, Linus Ullmark provides a massive backbone ranking 6th in GSAx over his last 20 games. Ottawa also took the first head-to-head meeting 4-1 back in November.",
         "matchup_edges": [
-          "Capitals’ possession advantage (Corsi 54.9% vs. 52.7%)",
-          "Islanders’ defensive shutdown (expected‑goals‑against 2.52 vs. 2.30)",
-          "Sorokin’s elite recent form (GSAx 6)"
+          "Ottawa holds a distinct advantage in net with Linus Ullmark ranking 6th in recent GSAx compared to Pittsburgh's Arturs Silovs at 80th.",
+          "The Senators have capitalized much better on their chances, holding the 5th-best goals for percentage in the league.",
+          "Ottawa controls high-danger chances much better, ranking 15th compared to the Penguins at 29th."
         ],
-        "x_factor": "Will the Capitals’ high‑quality chances translate into a win against an Islanders defense that has been shutting down opponents in the last 20 games?",
-        "key_question": "Can Washington’s possession and high‑danger generation overcome New York’s defensive structure and Sorokin’s hot goaltending?",
-        "quick_takeaway": "Capitals’ possession edge faces an Islanders defense that has been stifling opponents, making the game a battle of offensive quality versus defensive resilience."
+        "x_factor": "Linus Ullmark's elite recent form in the crease against a Pittsburgh offense that struggles to generate consistent pressure.",
+        "key_question": "Can the Penguins find a way to generate sustained zone time and high-danger looks to snap their three-game losing streak?",
+        "quick_takeaway": "Ottawa holds a clear edge in net and finishing talent, making it an uphill battle for a sliding Pittsburgh squad."
       }
     },
     {
-      "game_date": "2026-12-30",
-      "away_team": "Sabres",
-      "home_team": "Panthers",
+      "game_date": "2026-12-31",
+      "away_team": "Hurricanes",
+      "home_team": "Red Wings",
       "goalies": {
-        "away": "Luukkonen",
-        "home": "Markstrom"
+        "away": "Kochetkov",
+        "home": "Postava"
       },
       "provider": "groq",
       "preview": {
-        "headline": "Panthers’ High‑Scoring Edge vs. Sabres’ Finishing Dilemma",
-        "summary": "The Panthers’ top‑tier goal‑for and possession metrics give them a clear statistical advantage, but the Sabres’ elite shooting percentage and high‑danger chance share could spark a surprise. The matchup hinges on whether the Panthers can convert their higher expected‑goals output into actual goals or if the Sabres’ finishing efficiency will outweigh their modest possession numbers.",
-        "away_analysis": "The Sabres’ 48.93 % Corsi For places them near the bottom of the league, yet their 57.38 % goals‑for and 12.15 % shooting percentage rank 6th and 3rd respectively, showing a potent finish. Their 55.2 % high‑danger chances and 2.86 xGF/60 (rank 7) suggest they generate quality chances, but the 2.74 xGA/60 (rank 22) indicates they allow a high volume of shots. The goalie, Luukkonen, sits at a 20th‑rank GSAx, hinting at recent struggles in the last 20 games. Overall, the Sabres look to rely on their efficient scoring rather than possession dominance.",
-        "home_analysis": "The Panthers boast the league’s best goals‑for at 66.67 % and a solid 50.55 % Corsi For, ranking 1st and 14th respectively. Their 3.05 xGF/60 (rank 5) and 2.80 xGA/60 (rank 24) reflect a high‑output offense that also limits opponents. With a 11.51 % shooting percentage (rank 8) and 52.17 % high‑danger chances, they generate quality opportunities consistently. Markstrom’s 16th‑rank GSAx in the last 20 games suggests recent stability in goal. The Panthers’ advantage lies in superior possession and expected‑goals generation.",
+        "headline": "Carolina's Possession Edge vs. Detroit's Defensive Grind",
+        "summary": "The Hurricanes’ dominant possession and high‑danger output give them a clear statistical advantage over the Red Wings, who are struggling to convert chances and sit in the middle of the league on goal metrics. Carolina’s recent three‑game winning streak and top‑ranked Corsi make them the favorites, but Detroit’s low penalty rate and solid defensive numbers could keep the game tight.",
+        "away_analysis": "Carolina leads the league in Corsi For % (58.7) and Corsi For /60 (66.9), showing they control the puck in all zones. Their expected goals per 60 (3.26) tops the league, yet their actual goals per 60 (2.5) lag slightly, hinting at a modest finishing gap. With a 3‑game win streak and only one rest day, the Hurricanes are fresh and riding momentum.",
+        "home_analysis": "Detroit sits near the bottom of the league in Goals For % (42.2) and is 29th in actual goal scoring, while their expected goals % (50.5) is closer to the middle (14th). Their Corsi For % (52.5) and Corsi For /60 (56.8) are respectable, but they’re 8th in Corsi Against /60 (51.4), indicating a defensive focus. They’re on a one‑game losing streak and also have only one rest day.",
         "matchup_edges": [
-          "Panthers’ league‑best expected‑goals for per 60 gives them a 0.19 xGF/60 edge over the Sabres",
-          "Sabres’ 12.15 % shooting percentage, 3rd in the league, could offset their lower possession",
-          "Both teams have similar rest and workload, keeping fatigue neutral in the contest"
+          "Carolina’s top‑ranked possession and high‑danger chance generation give them a statistical edge in creating scoring opportunities.",
+          "Detroit’s solid defensive numbers and lower penalty rate could limit Carolina’s high‑danger chances and keep the game close.",
+          "Both teams have similar rest and game load, so fatigue is unlikely to swing the outcome."
         ],
-        "x_factor": "The Sabres’ explosive shooting efficiency versus the Panthers’ dominant possession and expected‑goals output will test whether finishing can outpace control.",
-        "key_question": "Will the Panthers’ possession advantage translate into more goals, or will the Sabres’ elite shooting percentage and high‑danger chance share spark a surprise upset?",
-        "quick_takeaway": "Panthers lead in possession and expected‑goals, but Sabres’ top‑tier shooting could tilt the game if they convert their chances efficiently."
+        "x_factor": "Carolina’s ability to generate 3.26 expected goals per 60, compared to Detroit’s 2.5, could expose a finishing gap that the Red Wings will need to overcome.",
+        "key_question": "Will Carolina’s possession dominance translate into a decisive goal differential, or will Detroit’s defensive grind and finishing issues keep the score tight?",
+        "quick_takeaway": "Carolina’s possession and high‑danger edge set the stage, but Detroit’s defensive focus could make for a low‑scoring showdown."
+      }
+    },
+    {
+      "game_date": "2026-12-31",
+      "away_team": "Canadiens",
+      "home_team": "Lightning",
+      "goalies": {
+        "away": "Fowler",
+        "home": "Vasilevskiy"
+      },
+      "provider": "gemini",
+      "preview": {
+        "headline": "Canadiens Visit Lightning as Tampa Bay Looks to Snap Skid",
+        "summary": "The Montreal Canadiens travel to face the Tampa Bay Lightning on December 31, 2026, with both teams playing their third game in four days. Tampa Bay enters on a five-game losing streak, looking to find offensive traction against a Montreal squad that secured a tight 2-1 victory in their previous meeting on December 2.",
+        "away_analysis": "The Canadiens hold a slight edge in underlying puck possession, ranking 14th in Corsi For % at 50.59. However, they struggle to generate high-danger looks, sitting 21st in high-danger chance percentage and 20th in expected goals percentage. Goaltender Fowler has been a bright spot, ranking 8th in GSAx over his last 20 appearances to help cover for defensive zone leakage.",
+        "home_analysis": "The Lightning are mired in a severe finishing slump, ranking 30th in the league with a 7.22 shooting percentage and a matching 30th in goals-for percentage. Despite generating decent shot volume with an 11th-ranked Corsi For per 60, their expected goals metrics lag behind. Vasilevskiy anchors the backend with a solid 12th-ranked GSAx over his last 20 games, trying to keep them afloat during this drought.",
+        "matchup_edges": [
+          "Montreal holds a slight advantage in expected goal suppression and defensive metrics.",
+          "Tampa Bay generates more raw shot attempts but struggles immensely to finish.",
+          "Both teams enter with identical one-day rest and heavy recent schedule congestion."
+        ],
+        "x_factor": "Lightning finishing regression, as Tampa Bay's 30th-ranked shooting percentage has to correct itself eventually for them to break their losing skid.",
+        "key_question": "Can the Lightning solve Fowler and break out of their offensive funk, or will Montreal's disciplined checking style grind out another low-scoring win?",
+        "quick_takeaway": "This is a battle of struggling offenses where Tampa Bay's strong shot generation clashes with Montreal's superior goaltending and tighter defensive suppression."
+      }
+    },
+    {
+      "game_date": "2026-12-31",
+      "away_team": "Capitals",
+      "home_team": "Blue Jackets",
+      "goalies": {
+        "away": "Lindgren",
+        "home": "Greaves"
+      },
+      "provider": "gemini",
+      "preview": {
+        "headline": "Capitals Visit Blue Jackets Following Holiday Clash",
+        "summary": "The Washington Capitals travel to face the Columbus Blue Jackets on December 31, 2026, looking to maintain their dominant underlying form. These teams met recently on December 26, where the Capitals secured a 6-4 victory at home. Washington enters on a four-game winning streak, while Columbus plays with a one-day rest advantage.",
+        "away_analysis": "The Capitals are playing dominant possession hockey, ranking 5th in Corsi For % and 5th in Expected Goals %. They generate constant pressure with a strong 4th-ranked expected goals for rate while suppressing chances efficiently at 6th in expected goals against per 60. Even with zero days of rest following a busy stretch, their elite underlying control makes them a tough matchup.",
+        "home_analysis": "The Blue Jackets struggle to control play, sitting 28th in Corsi For % and 28th in Expected Goals %. Columbus relies heavily on a top-10 shooting percentage to stay competitive despite ranking 30th in high-danger chance percentage and expected goals against per 60. Greaves holds a 64th-ranked GSAx over his last 20 games and will need to withstand heavy pressure.",
+        "matchup_edges": [
+          "Washington holds a massive advantage in possession and shot-attempt suppression, ranking 4th in Corsi Against per 60 compared to Columbus at 27th.",
+          "The Capitals generate high-danger opportunities at an elite clip, ranking 4th in high-danger chances percentage while the Blue Jackets rank 30th.",
+          "Columbus relies on a top-10 shooting percentage to offset defensive struggles, facing a Washington defense that allows very little space."
+        ],
+        "x_factor": "Fatigue versus desperation, as the Capitals play on zero days of rest while Columbus looks to avenge a 6-4 loss from a few days ago.",
+        "key_question": "Can the Blue Jackets defense survive Washington's relentless wave of high-danger chances?",
+        "quick_takeaway": "The Capitals bring overwhelming possession metrics into Columbus, making it vital for the Blue Jackets to capitalize on every limited scoring chance."
+      }
+    },
+    {
+      "game_date": "2026-12-31",
+      "away_team": "Blues",
+      "home_team": "Golden Knights",
+      "goalies": {
+        "away": "Hofer",
+        "home": "Hart"
+      },
+      "provider": "gemini",
+      "preview": {
+        "headline": "Golden Knights Host Blues in New Year's Eve Showdown",
+        "summary": "The St. Louis Blues visit the Vegas Golden Knights on December 31, 2026, bringing a sharp contrast in territorial control and goaltending form to this year-end matchup.",
+        "away_analysis": "The Blues enter on a two-game losing streak while dealing with a heavy recent schedule, playing their second game in four days with one day of rest. Statistically, St. Louis ranks 26th in Corsi For % and 28th in Corsi Against / 60, but they punch above their weight with a 10th-ranked Goals For % thanks to strong finishing. Goalie Hofer provides a massive structural advantage, sitting 1st in GSAx over his last 20 games.",
+        "home_analysis": "The Golden Knights hold a notable territorial edge, ranking 6th in Expected Goals % and 7th in High Danger Chances % behind a defensively stingy unit that yields the 2nd-fewest expected goals against per 60. Vegas is on a one-game win streak and shares an identical rest advantage of one day after playing twice in the last four days. However, netminder Hart enters with a struggling 62nd-ranked GSAx over his last 20 appearances.",
+        "matchup_edges": [
+          "Vegas owns a clear territorial advantage in high-danger chance share, ranking 7th compared to St. Louis at 17th.",
+          "St. Louis struggles to suppress shot attempts, sitting 28th in Corsi Against per 60 against a Vegas offense that ranks 13th in generated shot attempts.",
+          "The Blues feature a definitive edge in recent goaltending form with Hofer ranking 1st in GSAx over his last 20 games, well ahead of Hart."
+        ],
+        "x_factor": "Goaltending performance will dictate the pace, specifically whether Hofer can continue his elite run to mask St. Louis's defensive metrics against a relentless Vegas attack.",
+        "key_question": "Can the Golden Knights turn their superior expected goal share and high-danger chance suppression into an actual multi-goal win against an elite stretch of goaltending?",
+        "quick_takeaway": "Vegas controls play better across the board, but a massive goaltending advantage for St. Louis creates a fascinating battle between territorial dominance and elite shot-stopping."
+      }
+    },
+    {
+      "game_date": "2026-12-31",
+      "away_team": "Avalanche",
+      "home_team": "Mammoth",
+      "goalies": {
+        "away": "Wedgewood",
+        "home": "Vejmelka"
+      },
+      "provider": "gemini",
+      "preview": {
+        "headline": "Avalanche Seek Redemption Against Mammoth in New Year's Eve Clash",
+        "summary": "The Colorado Avalanche visit the Utah Mammoth on Wednesday night looking to avenge a 3-2 overtime loss from earlier this month. Both teams enter on one-game winning streaks with identical one-day rest advantages.",
+        "away_analysis": "The Avalanche dominate play territorially, ranking second in Expected Goals % (59.95) and third in Corsi For % (55.95) while generating chance volume at an elite rate. However, their actual Goals For % sits down at 26th because of an anemic 6.8% shooting percentage, which ranks last in the league. With Wedgewood slated in goal carrying a 78th-ranked GSAx over his last 20 games, Colorado desperately needs their underlying dominance to finally translate to the scoreboard.",
+        "home_analysis": "The Mammoth hold their own territorially, ranking seventh in both Corsi For % and Expected Goals % while suppressing chances effectively with a top-ten Expected Goals Against mark. Like Colorado, Utah struggles to finish, ranking 27th in shooting percentage at 7.85% and 24th in actual goals percentage. Karel Vejmelka provides a stabilizing presence in net with a 41st-ranked GSAx over his last 20 games, giving the hosts a notable edge in recent goaltending performance.",
+        "matchup_edges": [
+          "Colorado holds a massive territorial advantage in expected goals generation (2nd vs 7th)",
+          "Utah enjoys a clear edge in recent goaltending performance behind Vejmelka's 41st-ranked GSAx",
+          "Both teams struggle mightily with finishing, ranking in the bottom six in shooting percentage"
+        ],
+        "x_factor": "Finishing luck and shooting regression for Colorado's elite chance-generation engine.",
+        "key_question": "Can the Avalanche turn their overwhelming territorial play into actual goals against Vejmelka?",
+        "quick_takeaway": "Colorado controls play at an elite level but struggles to score, while Utah counters with superior recent goaltending in a rematch of a tight December battle."
+      }
+    },
+    {
+      "game_date": "2026-12-31",
+      "away_team": "Jets",
+      "home_team": "Flames",
+      "goalies": {
+        "away": "Skinner",
+        "home": "Wolf"
+      },
+      "provider": "gemini",
+      "preview": {
+        "headline": "Flames Host Jets in Battle of Struggling Possession Squads",
+        "summary": "The Winnipeg Jets visit the Calgary Flames on December 31, 2026, bringing matching struggles in territorial control but a notable contrast in goaltending form. Both clubs sit near the bottom of the league in expected goals and high-danger share, making this an intriguing clash to see which struggling team can find an edge.",
+        "away_analysis": "The Jets arrive on two days of rest following a recent loss, looking to shore up severe defensive leakiness. Ranking 31st in both Corsi For% and expected goals share alongside a 32nd-ranked expected goals against rate, Winnipeg constantly finds itself defending in waves. Skinner faces an uphill battle behind a porous defense, holding a 67th-ranked GSAx over his last 20 games.",
+        "home_analysis": "The Flames enter on a two-game winning streak despite playing on one day of rest, boasting a distinct advantage in chance generation relative to their opponent. Calgary ranks a respectable 9th in expected goals for per 60, though a dismal 7.33 shooting percentage has cratered their actual goal share to 32nd in the league. In net, Wolf provides a major backbone with an 11th-ranked GSAx over his last 20 appearances.",
+        "matchup_edges": [
+          "Calgary holds a clear advantage in recent goaltending form with Wolf ranking 11th in GSAx compared to Skinner at 67th.",
+          "The Flames generate chance volume much more effectively, sitting 9th in expected goals for per 60 versus the Jets at 21st.",
+          "Winnipeg enters with a rest advantage of two full days compared to Calgary's one."
+        ],
+        "x_factor": "Goaltending disparity, where Wolf's stellar recent form contrasts sharply with Skinner's defensive struggles.",
+        "key_question": "Can Calgary's strong chance generation finally translate past their league-worst finishing woes against a weak Winnipeg defense?",
+        "quick_takeaway": "Calgary holds the underlying offensive and goaltending edges, but both teams' severe defensive vulnerabilities leave the door wide open."
+      }
+    },
+    {
+      "game_date": "2026-12-31",
+      "away_team": "Rangers",
+      "home_team": "Stars",
+      "goalies": {
+        "away": "Korpisalo",
+        "home": "Oettinger"
+      },
+      "provider": "gemini",
+      "preview": {
+        "headline": "Stars Look to Translate Dominant Metrics Against Resurgent Rangers",
+        "summary": "The Dallas Stars return home looking to halt a two-game skid against a New York Rangers squad riding a three-game winning streak. Despite their recent momentum, the Rangers face a steep statistical hill against a powerhouse Stars team that controls play at an elite level.",
+        "away_analysis": "The Rangers enter on a three-game win streak, but their underlying metrics suggest they are living on borrowed time. Ranking 30th in both Corsi For% and Expected Goals%, New York struggles to generate possession and bleeds chances defensively. However, they possess a top-10 shooting percentage that has helped mask their territorial deficiencies during their current run.",
+        "home_analysis": "Dallas controls the ice unlike almost anyone else in the league, ranking top-three in Expected Goals% and High Danger Chances% while boasting the league's stingiest defense at suppressing Corsi against. Jake Oettinger anchors the backend with solid form, though the Stars will look to turn their territorial dominance into actual multi-goal wins after dropping two straight.",
+        "matchup_edges": [
+          "Possession and Control: Dallas ranks 4th in Corsi For% facing a Rangers team sitting 30th.",
+          "Chance Generation: The Stars generate a high-danger share of 61.22% (2nd), while New York struggles at 44.7% (26th).",
+          "Defensive Suppression: Dallas surrenders just 44.14 Corsi against per 60 minutes, leading the league in suppression."
+        ],
+        "x_factor": "Finishing variance: Can the Rangers' high shooting percentage continue to overcome a heavily lopsided share of expected goals?",
+        "key_question": "Will the Stars' elite territorial control translate to the scoreboard, or can New York lean on opportunistic finishing to steal a road win?",
+        "quick_takeaway": "Dallas holds a massive territorial advantage across nearly every underlying metric, making this a severe test for a Rangers team relying heavily on opportunistic finishing."
       }
     }
   ]
